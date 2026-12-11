@@ -472,7 +472,7 @@ export function runTraining(
   const MAX_ROWS = 30000;
   if (order.length > MAX_ROWS) {
     capped = order.slice(0, MAX_ROWS);
-    warnings.push(`Dataset capped at ${MAX_ROWS.toLocaleString()} rows for in-browser training (seeded sample). Upload a smaller extract for exact full-data results.`);
+    warnings.push(`Dataset capped at ${MAX_ROWS.toLocaleString()} rows for in-browser training (seeded subset). Upload a smaller extract for exact full-data results.`);
   }
   const nTest = Math.max(10, Math.round(capped.length * (s.testPct / 100)));
   const testIdx = capped.slice(0, nTest);

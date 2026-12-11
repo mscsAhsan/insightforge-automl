@@ -6,8 +6,8 @@ export default {
     extend: {
       colors: {
         ink: '#0b1020',
-        accent: '#6d5cff',
-        accent2: '#00b8a9',
+        accent: '#6366f1',
+        accent2: '#0d9488',
       },
       fontFamily: { sans: ['Inter', 'ui-sans-system', 'system-ui', 'Segoe UI', 'Roboto', 'sans-serif'] },
     },

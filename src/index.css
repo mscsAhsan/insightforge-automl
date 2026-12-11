@@ -4,15 +4,59 @@
 
 :root { color-scheme: light; }
 .dark { color-scheme: dark; }
-body { @apply bg-slate-100 text-slate-900 dark:bg-ink dark:text-slate-100 antialiased; }
+html { scroll-behavior: smooth; }
+body {
+  @apply bg-[#f5f6fb] text-slate-900 antialiased dark:bg-[#0b1120] dark:text-slate-100;
+  font-family: Inter, ui-sans-system, system-ui, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  background-image:
+    radial-gradient(900px 420px at 85% -120px, rgba(99, 102, 241, 0.14), transparent 60%),
+    radial-gradient(700px 380px at -10% 0%, rgba(20, 184, 166, 0.10), transparent 55%);
+  background-attachment: fixed;
+}
+.dark body, body.dark { background-image: radial-gradient(900px 420px at 85% -120px, rgba(99,102,241,.22), transparent 60%), radial-gradient(700px 380px at -10% 0%, rgba(20,184,166,.14), transparent 55%); }
 
-.card { @apply rounded-2xl border border-slate-200 bg-white shadow-sm dark:border-slate-800 dark:bg-slate-900; }
-.btn { @apply inline-flex items-center justify-center gap-2 rounded-lg px-3.5 py-2 text-sm font-medium transition disabled:cursor-not-allowed disabled:opacity-50; }
-.btn-primary { @apply btn bg-accent text-white hover:bg-indigo-600; }
-.btn-ghost { @apply btn border border-slate-300 bg-white text-slate-700 hover:bg-slate-50 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-200 dark:hover:bg-slate-800; }
-.input { @apply w-full rounded-lg border border-slate-300 bg-white px-3 py-2 text-sm dark:border-slate-700 dark:bg-slate-800; }
-.label { @apply mb-1 block text-xs font-semibold uppercase tracking-wide text-slate-500 dark:text-slate-400; }
-.th { @apply px-3 py-2 text-left text-xs font-semibold uppercase tracking-wide text-slate-500 dark:text-slate-400 whitespace-nowrap; }
+.card { @apply rounded-3xl border border-slate-200/80 bg-white shadow-[0_10px_35px_-18px_rgba(30,41,82,0.28)] dark:border-slate-800 dark:bg-slate-900/90; }
+.btn { @apply inline-flex items-center justify-center gap-2 rounded-xl px-4 py-2.5 text-sm font-semibold transition focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-400 disabled:cursor-not-allowed disabled:opacity-45; }
+.btn-primary { @apply btn bg-indigo-600 text-white shadow-[0_8px_20px_-8px_rgba(79,70,229,0.8)] hover:bg-indigo-500; }
+.btn-secondary { @apply btn bg-teal-600 text-white hover:bg-teal-500; }
+.btn-ghost { @apply btn border border-slate-300 bg-white text-slate-700 hover:border-indigo-300 hover:bg-indigo-50 hover:text-indigo-700 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-200 dark:hover:bg-slate-800 dark:hover:text-white; }
+.input { @apply w-full rounded-xl border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 shadow-sm transition focus:border-indigo-500 focus:outline-none focus:ring-2 focus:ring-indigo-200 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-100 dark:focus:ring-indigo-900; }
+.label { @apply mb-1.5 block text-xs font-bold uppercase tracking-[0.08em] text-slate-500 dark:text-slate-400; }
+.hint { @apply text-xs leading-relaxed text-slate-500 dark:text-slate-400; }
+
+.table-wrap { @apply max-h-[520px] overflow-auto rounded-2xl border border-slate-200 dark:border-slate-800; }
+table.data-table { @apply min-w-full border-collapse text-sm; }
+table.data-table thead th { @apply sticky top-0 z-10 whitespace-nowrap bg-slate-50 px-4 py-3 text-left text-[11px] font-bold uppercase tracking-[0.08em] text-slate-500 shadow-[inset_0_-1px_0_#e2e8f0] dark:bg-slate-800 dark:text-slate-300 dark:shadow-[inset_0_-1px_0_#1e293b]; }
+table.data-table tbody td { @apply whitespace-nowrap px-4 py-2.5 text-slate-700 dark:text-slate-200; }
+table.data-table tbody tr:nth-child(even) { @apply bg-slate-50/70 dark:bg-slate-800/35; }
+table.data-table tbody tr { @apply transition hover:bg-indigo-50/80 dark:hover:bg-indigo-950/40; }
+table.data-table td.num, table.data-table th.num { @apply text-right tabular-nums; }
+.th { @apply px-3 py-2 text-left text-xs font-bold uppercase tracking-wide text-slate-500 dark:text-slate-400 whitespace-nowrap; }
 .td { @apply px-3 py-2 text-sm whitespace-nowrap; }
-.tab { @apply rounded-lg px-3.5 py-2 text-sm font-medium text-slate-600 hover:bg-slate-200/70 dark:text-slate-300 dark:hover:bg-slate-800; }
-.tab-active { @apply bg-accent text-white hover:bg-accent dark:text-white; }
+
+.step-btn { @apply flex min-w-0 flex-1 items-center gap-3 rounded-2xl border px-3 py-3 text-left transition sm:px-4; }
+.step-idle { @apply border-slate-200 bg-white text-slate-600 hover:border-indigo-300 hover:text-indigo-700 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-300 dark:hover:border-indigo-700; }
+.step-active { @apply border-indigo-600 bg-indigo-600 text-white shadow-[0_12px_28px_-12px_rgba(79,70,229,0.9)]; }
+.step-done { @apply border-teal-200 bg-teal-50 text-teal-900 hover:border-teal-400 dark:border-teal-900 dark:bg-teal-950/50 dark:text-teal-100; }
+.step-disabled { @apply cursor-not-allowed border-slate-200 bg-slate-100/70 text-slate-400 opacity-70 dark:border-slate-800 dark:bg-slate-900/60 dark:text-slate-500; }
+.step-num { @apply flex h-9 w-9 shrink-0 items-center justify-center rounded-full text-sm font-extrabold; }
+
+.kpi { @apply card p-5; }
+.kpi-label { @apply text-[11px] font-bold uppercase tracking-[0.1em] text-slate-500 dark:text-slate-400; }
+.kpi-value { @apply mt-1.5 truncate text-3xl font-extrabold tracking-tight text-slate-900 dark:text-white; }
+.kpi-sub { @apply mt-1 text-xs text-slate-500 dark:text-slate-400; }
+.chip { @apply inline-flex items-center gap-1.5 rounded-full border border-indigo-200 bg-indigo-50 px-3 py-1 text-xs font-semibold text-indigo-700 dark:border-indigo-900 dark:bg-indigo-950/60 dark:text-indigo-200; }
+.segmented { @apply inline-flex flex-wrap gap-1 rounded-2xl border border-slate-200 bg-slate-100/80 p-1 dark:border-slate-800 dark:bg-slate-800/70; }
+.segmented button { @apply rounded-xl px-4 py-2 text-sm font-semibold text-slate-600 transition hover:text-indigo-700 dark:text-slate-300 dark:hover:text-white; }
+.segmented button.seg-active { @apply bg-white text-indigo-700 shadow-sm dark:bg-slate-900 dark:text-indigo-300; }
+.chart-title { @apply text-base font-bold tracking-tight text-slate-900 dark:text-white; }
+.chart-sub { @apply mt-0.5 text-sm text-slate-500 dark:text-slate-400; }
+.chart-caption { @apply mt-3 rounded-xl bg-indigo-50/80 px-3.5 py-2.5 text-[13px] leading-relaxed text-indigo-950 dark:bg-indigo-950/45 dark:text-indigo-100; }
+.dropzone { @apply flex cursor-pointer flex-col items-center justify-center rounded-3xl border-2 border-dashed px-6 py-12 text-center transition; }
+.dropzone-idle { @apply border-indigo-300 bg-indigo-50/50 hover:border-indigo-500 hover:bg-indigo-50 dark:border-indigo-800 dark:bg-indigo-950/25 dark:hover:bg-indigo-950/45; }
+.dropzone-over { @apply border-teal-500 bg-teal-50 dark:bg-teal-950/50; }
+.model-card { @apply flex cursor-pointer items-start gap-3 rounded-2xl border p-4 transition; }
+.model-on { @apply border-indigo-500 bg-indigo-50/80 ring-1 ring-indigo-200 dark:border-indigo-600 dark:bg-indigo-950/45 dark:ring-indigo-900; }
+.model-off { @apply border-slate-200 bg-white hover:border-indigo-300 dark:border-slate-800 dark:bg-slate-900 dark:hover:border-indigo-800; }
+input[type="checkbox"] { @apply h-4 w-4 shrink-0 rounded accent-indigo-600; }
+::selection { background: #c7d2fe; }

@@ -11,14 +11,15 @@ For tabular supervised learning, classical algorithms (logistic regression, tree
 ## Features
 
 ### Data
-- CSV upload (PapaParse) with a 20 MB guard prompt and a 50,000-row warning.
-- Built-in synthetic sample dataset (900 rows, generated deterministically in code, also shipped as `public/sample-churn.csv`). It is simulated features + a churn target for trying the workflow - not real customer data.
-- Save / load / delete the current dataset in IndexedDB. Settings and the last dataset summary persist in localStorage.
+- Bring your own CSV: drag-and-drop or file picker (PapaParse), with a 20 MB guard prompt and a 50,000-row warning. There is no pre-loaded or built-in dataset - the app starts empty and only ever analyses files you upload.
+- In-app guidance on CSV structure: header row, one observation per row, one target column, feature columns, missing values, and why ID / leakage columns should be removed.
+- Save / load / delete your own uploaded dataset in IndexedDB, so you can return to it later in the same browser. Settings and the last dataset summary persist in localStorage.
 - Target column selector and classification vs regression auto-detection (with manual override).
+- Clear four-step workflow (1 Upload Data, 2 Explore, 3 Train Models, 4 Results and Explain) with steps locked until their prerequisites are met. Light theme by default, with a dark theme toggle.
 
 ### Explore (EDA)
 - Per-column type, missing %, unique count, mean, median, std, min, quartiles, max, skewness, IQR outlier count, top categorical values.
-- Histogram per numeric column, missing-values chart, Pearson correlation heatmap table (pairwise-complete).
+- Target distribution chart, missing-values chart, a column explorer (histogram for numeric columns, category bars for categorical columns), and a Pearson correlation heatmap with a colour scale (pairwise-complete). Every chart has labelled axes, a legend, tooltips and a plain-language caption.
 
 ### Train
 - Preprocessing fit on the training split only (no leakage): median imputation (numeric), mode imputation (categorical), optional standardization, one-hot encoding capped at 12 categories per column (rest grouped as `__other__`).
@@ -49,18 +50,16 @@ For tabular supervised learning, classical algorithms (logistic regression, tree
 
 ```
 src/
-  App.tsx               UI: Data / Explore / Train / Evaluate / Predict / Insights
+  App.tsx               UI: Upload Data / Explore / Train Models / Results and Explain
   lib/
     types.ts            shared types, serializable model artifacts
     stats.ts            descriptive statistics, correlation, task detection, seeded RNG
     ml.ts               preprocessing, algorithms, metrics, training pipeline, predictArtifact
-    sample.ts           deterministic synthetic sample generator
     insights.ts         rule-grounded insights + question parser
     idb.ts              minimal IndexedDB wrapper
   workers/
     ml.worker.ts        runs runTraining off the main thread, posts progress
 public/
-  sample-churn.csv      the synthetic sample as a file
   _redirects            SPA fallback for Cloudflare Pages / Netlify-style hosts
 vercel.json             SPA rewrite + build settings for Vercel
 ```
