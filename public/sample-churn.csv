@@ -1,0 +1,901 @@
+customer_id,age,tenure_months,contract,plan,monthly_charge,total_charge,usage_gb,support_calls,late_payments,satisfaction_score,region,payment_method,churn
+10001,49,17,Month-to-month,Standard,60,1020,87,2,2,4,North,Card,Yes
+10002,38,22,Month-to-month,Standard,63,1386,29,0,0,8,Central,Card,No
+10003,34,44,One year,Standard,58,2552,20,2,0,3,East,Bank transfer,No
+10004,36,28,Month-to-month,Basic,38,1064,22,1,0,7,South,Cash voucher,No
+10005,19,25,Month-to-month,Premium,113,2825,81,2,1,6,West,Card,Yes
+10006,41,37,Two year,Basic,31,1147,26,2,1,6,East,Card,No
+10007,25,46,Month-to-month,Basic,39,1794,9,1,0,2,South,Card,No
+10008,53,72,Month-to-month,Standard,66,4752,101,2,0,7,South,Cash voucher,No
+10009,60,45,Two year,Basic,36,1620,64,2,1,,East,Bank transfer,No
+10010,55,34,Two year,Premium,103,3502,58,1,2,6,North,Bank transfer,No
+10011,33,36,Two year,Standard,66,2376,63,1,1,5,South,Cash voucher,No
+10012,46,28,Month-to-month,Standard,64,1792,80,2,1,9,Central,Card,No
+10013,47,36,One year,Standard,68,2448,69,1,2,3,South,Card,No
+10014,33,15,Month-to-month,Basic,35,525,65,1,0,7,South,Cash voucher,No
+10015,55,41,Two year,Premium,104,4264,114,4,1,5,North,Card,No
+10016,48,36,Month-to-month,Standard,87,3132,51,2,2,6,Central,Card,No
+10017,58,43,Two year,Basic,39,1677,53,1,0,9,West,Card,No
+10018,43,50,Month-to-month,Standard,50,2500,103,1,0,8,West,Card,No
+10019,31,54,Two year,Basic,41,2214,87,0,1,8,Central,Card,No
+10020,46,64,One year,Basic,41,2624,1,2,1,6,North,Card,No
+10021,49,27,Month-to-month,Standard,58,1566,87,4,1,4,South,Card,Yes
+10022,51,48,Month-to-month,Basic,49,2352,22,2,1,3,North,Card,No
+10023,33,43,Month-to-month,Basic,22,946,59,3,1,7,East,Card,No
+10024,46,48,Month-to-month,Standard,58,2784,18,4,1,3,West,Card,No
+10025,53,26,Month-to-month,Standard,76,1976,73,0,0,7,Central,Cash voucher,No
+10026,53,47,Two year,Basic,40,1880,35,0,1,8,West,Card,No
+10027,21,31,One year,Basic,40,1240,32,2,0,8,West,Card,No
+10028,51,43,One year,Basic,33,1419,52,2,1,6,Central,Bank transfer,No
+10029,45,13,Month-to-month,Standard,69,897,39,3,1,7,North,Card,Yes
+10030,43,40,One year,Basic,40,1600,24,3,0,5,South,Card,No
+10031,43,34,One year,Standard,69,2346,107,0,2,5,West,Card,No
+10032,18,13,Month-to-month,Premium,89,1157,35,1,2,3,Central,Bank transfer,No
+10033,25,44,One year,Standard,58,2552,37,0,1,6,East,Bank transfer,No
+10034,28,23,Month-to-month,Basic,34,782,31,3,0,6,South,Card,No
+10035,18,56,One year,Basic,32,1792,41,2,0,6,Central,Card,No
+10036,35,35,Month-to-month,Basic,29,1015,48,3,0,5,East,Card,No
+10037,61,36,Month-to-month,Basic,36,1296,20,1,0,,South,Bank transfer,No
+10038,50,34,Two year,Basic,27,918,6,3,1,4,North,Card,No
+10039,58,39,One year,Basic,33,1287,75,3,1,6,Central,Card,No
+10040,52,20,One year,Basic,28,560,66,3,2,2,North,Cash voucher,No
+10041,37,37,Month-to-month,Premium,107,3959,134,0,0,5,West,Bank transfer,No
+10042,45,42,Month-to-month,Standard,55,2310,114,1,0,6,Central,Card,No
+10043,28,35,Month-to-month,Basic,35,1225,68,1,1,6,South,Card,No
+10044,38,31,One year,Standard,51,1581,75,0,0,6,East,Card,No
+10045,53,27,Month-to-month,Basic,27,729,63,1,0,7,West,Card,No
+10046,32,42,Month-to-month,Basic,37,1554,44,1,0,6,Central,Card,No
+10047,52,46,One year,Standard,60,2760,121,1,0,6,East,Bank transfer,No
+10048,44,15,One year,Basic,35,525,6,0,0,6,East,Card,No
+10049,61,40,One year,Standard,65,2600,74,1,0,6,North,Card,No
+10050,46,15,Month-to-month,Standard,59,885,13,2,1,3,West,Cash voucher,Yes
+10051,37,54,Month-to-month,Basic,25,1350,21,1,2,4,North,Bank transfer,No
+10052,51,49,Month-to-month,Standard,64,3136,100,2,3,2,Central,Cash voucher,No
+10053,31,49,One year,Premium,109,5341,81,1,1,5,North,Card,No
+10054,27,50,Month-to-month,Premium,110,5500,106,3,1,8,South,Card,No
+10055,58,30,Month-to-month,Standard,62,1860,74,3,1,4,Central,Card,No
+10056,36,22,Month-to-month,Standard,59,1298,62,0,3,6,West,Card,No
+10057,41,40,Month-to-month,Standard,78,3120,14,4,2,4,Central,Card,No
+10058,30,49,Month-to-month,Basic,14,686,41,4,0,4,East,Card,No
+10059,19,34,Month-to-month,Standard,74,2516,52,3,0,,South,Bank transfer,No
+10060,40,67,One year,Premium,114,7638,96,2,1,3,East,Card,No
+10061,61,40,Two year,Premium,114,4560,84,1,1,6,West,Bank transfer,No
+10062,32,37,One year,Standard,73,2701,46,2,1,2,North,Bank transfer,No
+10063,35,36,One year,Basic,41,1476,26,4,1,,Central,Card,No
+10064,33,33,Two year,Standard,68,2244,92,2,1,4,South,Bank transfer,No
+10065,33,36,One year,Premium,105,3780,89,2,3,4,East,Bank transfer,No
+10066,33,39,Month-to-month,Standard,60,2340,39,1,1,4,East,Bank transfer,No
+10067,34,29,One year,Standard,59,1711,65,2,0,8,North,Card,No
+10068,49,18,Two year,Standard,66,1188,75,3,0,5,Central,Bank transfer,No
+10069,25,49,One year,Basic,34,1666,23,2,0,,East,Bank transfer,No
+10070,38,36,One year,Premium,105,3780,51,1,1,7,North,Cash voucher,No
+10071,52,41,Month-to-month,Standard,74,3034,29,0,3,7,North,Card,No
+10072,18,19,Month-to-month,Standard,75,1425,87,1,1,5,South,Card,Yes
+10073,49,37,One year,Standard,58,2146,66,4,0,4,East,Card,No
+10074,42,28,Month-to-month,Premium,117,3276,110,0,0,8,West,Card,Yes
+10075,45,12,Month-to-month,Standard,67,804,22,4,0,1,East,Card,Yes
+10076,36,33,Month-to-month,Standard,66,2178,68,0,1,5,Central,Card,No
+10077,47,38,Month-to-month,Basic,37,1406,7,3,0,6,North,Bank transfer,No
+10078,25,33,Month-to-month,Basic,30,990,46,2,0,7,South,Card,No
+10079,38,13,One year,Premium,98,1274,79,3,0,4,North,Card,No
+10080,62,61,One year,Basic,34,2074,25,1,0,8,South,Bank transfer,No
+10081,33,58,One year,Standard,52,3016,74,5,0,3,North,Bank transfer,Yes
+10082,32,38,Month-to-month,Basic,34,1292,23,0,0,8,South,Bank transfer,No
+10083,43,16,One year,Standard,63,1008,38,0,2,7,South,Bank transfer,No
+10084,44,33,One year,Basic,26,858,41,2,1,6,South,Card,Yes
+10085,39,35,Month-to-month,Premium,110,3850,105,0,0,8,North,Cash voucher,No
+10086,47,36,Month-to-month,Basic,29,1044,8,4,2,3,West,Card,No
+10087,40,28,Month-to-month,Basic,37,1036,1,1,0,8,South,Bank transfer,No
+10088,43,42,One year,Standard,63,2646,36,1,0,4,South,Cash voucher,No
+10089,46,50,Month-to-month,Basic,27,1350,39,2,0,5,East,Card,No
+10090,53,34,Two year,Standard,56,1904,50,0,2,5,West,Bank transfer,No
+10091,51,13,Two year,Basic,33,429,49,1,1,5,South,Card,No
+10092,37,20,Month-to-month,Standard,64,1280,69,3,0,4,West,Bank transfer,No
+10093,25,22,Month-to-month,Premium,110,2420,51,1,1,7,South,Card,No
+10094,46,60,One year,Standard,64,3840,83,2,0,7,Central,Card,No
+10095,61,40,One year,Premium,111,4440,78,0,0,9,North,Card,No
+10096,42,40,Month-to-month,Standard,63,2520,72,1,1,4,East,Card,No
+10097,36,43,Two year,Standard,60,2580,1,0,1,7,West,Bank transfer,No
+10098,48,33,Month-to-month,Premium,107,3531,80,1,0,6,South,Cash voucher,No
+10099,47,10,Month-to-month,Basic,32,320,97,2,0,6,West,Bank transfer,No
+10100,50,36,Month-to-month,Standard,64,2304,74,0,1,5,West,Card,No
+10101,41,20,One year,Standard,64,1280,61,4,2,4,East,Card,No
+10102,58,33,One year,Basic,37,1221,35,0,1,6,South,Card,No
+10103,30,30,Month-to-month,Standard,65,1950,63,3,1,5,North,Card,No
+10104,50,37,One year,Premium,116,4292,105,1,1,6,North,Cash voucher,No
+10105,48,42,Month-to-month,Basic,34,1428,34,1,2,5,South,Bank transfer,No
+10106,23,59,Month-to-month,Premium,95,5605,90,0,0,5,East,Card,No
+10107,79,27,One year,Basic,42,1134,1,4,0,5,South,Cash voucher,No
+10108,63,32,One year,Premium,110,3520,93,2,0,7,South,Card,No
+10109,34,36,One year,Standard,49,1764,54,2,0,4,North,Bank transfer,No
+10110,51,14,Month-to-month,Premium,98,1372,101,5,0,2,Central,Card,Yes
+10111,18,25,Month-to-month,Standard,58,1450,51,3,1,4,East,Bank transfer,Yes
+10112,52,30,Month-to-month,Standard,55,1650,54,3,1,5,Central,Bank transfer,No
+10113,26,38,One year,Standard,62,2356,96,1,1,7,East,Card,No
+10114,62,14,Month-to-month,Basic,26,364,89,3,1,3,South,Bank transfer,No
+10115,25,28,Month-to-month,Premium,111,3108,94,2,1,5,West,Card,Yes
+10116,34,27,One year,Standard,54,1458,65,2,2,8,East,Bank transfer,No
+10117,21,25,Month-to-month,Basic,34,850,32,1,0,7,Central,Cash voucher,No
+10118,42,33,Month-to-month,Basic,39,1287,63,1,1,9,North,Card,No
+10119,41,23,Month-to-month,Basic,24,552,1,5,0,5,North,Card,No
+10120,33,27,Month-to-month,Premium,90,2430,58,2,0,7,East,Card,No
+10121,56,45,Two year,Standard,65,2925,30,4,2,3,South,Cash voucher,No
+10122,34,19,Month-to-month,Basic,24,456,21,0,1,8,North,Cash voucher,No
+10123,18,39,One year,Basic,46,1794,8,1,1,5,East,Bank transfer,No
+10124,30,62,One year,Standard,58,3596,57,2,0,,West,Card,No
+10125,18,15,Month-to-month,Basic,30,450,49,1,1,7,Central,Bank transfer,No
+10126,45,30,Month-to-month,Basic,41,1230,60,4,0,2,East,Bank transfer,No
+10127,31,13,Two year,Basic,40,520,34,0,1,7,South,Cash voucher,No
+10128,39,31,Two year,Premium,116,3596,120,1,0,5,South,Card,No
+10129,28,68,Month-to-month,Standard,65,4420,50,1,0,4,East,Card,No
+10130,52,21,One year,Premium,89,1869,80,3,1,8,South,Bank transfer,No
+10131,68,48,Two year,Premium,102,4896,125,2,2,1,Central,Card,No
+10132,27,34,Month-to-month,Standard,80,2720,138,4,1,3,Central,Bank transfer,No
+10133,33,28,Month-to-month,Basic,36,1008,2,0,2,8,North,Bank transfer,No
+10134,43,46,Month-to-month,Basic,34,1564,58,1,0,2,South,Bank transfer,Yes
+10135,31,12,Month-to-month,Standard,58,696,59,5,0,3,North,Cash voucher,Yes
+10136,37,34,One year,Standard,56,1904,71,1,1,5,South,Bank transfer,No
+10137,39,35,One year,Basic,38,1330,27,2,0,6,South,Card,No
+10138,49,29,Two year,Standard,56,1624,75,0,1,4,South,Bank transfer,No
+10139,45,24,Two year,Premium,104,2496,125,5,1,5,West,Bank transfer,No
+10140,35,21,Two year,Premium,95,1995,74,2,1,4,North,Card,No
+10141,33,7,Month-to-month,Standard,61,427,73,3,0,7,South,Card,Yes
+10142,25,30,One year,Premium,108,3240,104,0,0,6,North,Bank transfer,No
+10143,58,15,Month-to-month,Basic,45,675,26,1,2,5,West,Card,No
+10144,18,24,Month-to-month,Premium,114,2736,81,3,1,5,Central,Bank transfer,No
+10145,19,26,One year,Standard,65,1690,53,1,1,8,Central,Card,No
+10146,40,17,One year,Premium,103,1751,84,1,0,9,East,Bank transfer,No
+10147,29,24,Two year,Basic,24,576,99,0,0,6,North,Cash voucher,No
+10148,27,35,One year,Standard,58,2030,80,2,0,5,North,Cash voucher,No
+10149,35,33,One year,Basic,30,990,70,1,0,6,South,Card,No
+10150,53,41,One year,Basic,43,1763,17,5,1,5,North,Bank transfer,No
+10151,29,33,Month-to-month,Premium,101,3333,102,3,0,5,West,Card,No
+10152,58,27,One year,Standard,55,1485,66,0,1,7,South,Cash voucher,Yes
+10153,38,48,Month-to-month,Basic,25,1200,1,1,0,5,South,Card,No
+10154,30,26,One year,Premium,95,2470,89,4,0,6,North,Card,No
+10155,67,52,Two year,Basic,42,2184,52,1,0,7,Central,Card,No
+10156,39,25,Month-to-month,Premium,96,2400,78,5,2,1,North,Card,Yes
+10157,42,45,One year,Basic,45,2025,1,4,0,5,North,Card,No
+10158,55,32,One year,Basic,31,992,41,7,1,1,West,Bank transfer,Yes
+10159,48,17,Month-to-month,Standard,51,867,60,2,1,4,North,Card,Yes
+10160,36,30,One year,Standard,70,2100,84,0,1,8,South,Card,No
+10161,42,64,Month-to-month,Basic,28,1792,31,1,1,5,South,Card,No
+10162,25,25,One year,Basic,37,925,33,1,1,4,South,Card,No
+10163,40,25,Two year,Basic,32,800,60,2,3,3,West,Card,No
+10164,56,24,Month-to-month,Standard,55,1320,36,2,0,5,West,Card,No
+10165,20,32,Month-to-month,Standard,52,1664,55,0,2,4,North,Cash voucher,No
+10166,61,29,Month-to-month,Standard,54,1566,57,4,2,5,East,Card,No
+10167,58,45,One year,Premium,105,4725,98,0,0,5,East,Card,No
+10168,65,33,Month-to-month,Basic,37,1221,72,0,3,8,North,Card,No
+10169,59,39,One year,Basic,36,1404,76,1,2,8,East,Bank transfer,No
+10170,39,55,One year,Premium,108,5940,133,2,0,6,East,Card,No
+10171,53,32,Two year,Basic,29,928,49,4,1,5,South,Card,No
+10172,37,41,One year,Basic,41,1681,4,3,0,7,North,Card,No
+10173,27,33,Month-to-month,Basic,44,1452,15,1,0,5,East,Cash voucher,No
+10174,27,27,Month-to-month,Basic,37,999,1,0,1,6,West,Card,No
+10175,48,33,Month-to-month,Basic,35,1155,1,1,0,7,West,Card,No
+10176,52,23,Two year,Basic,31,713,39,3,0,3,South,Cash voucher,No
+10177,59,44,One year,Basic,29,1276,17,1,1,6,East,Card,No
+10178,66,26,Month-to-month,Standard,58,1508,84,3,0,1,West,Card,No
+10179,23,81,Month-to-month,Premium,100,8100,120,0,2,5,West,Card,No
+10180,53,32,Two year,Basic,28,896,31,0,1,6,North,Bank transfer,No
+10181,52,42,Month-to-month,Standard,68,2856,70,0,1,5,West,Card,No
+10182,42,37,Month-to-month,Basic,36,1332,75,2,2,5,Central,Card,No
+10183,38,40,Month-to-month,Standard,62,2480,77,0,1,6,South,Card,No
+10184,58,19,Month-to-month,Basic,33,627,42,3,2,1,South,Card,Yes
+10185,72,16,Two year,Basic,28,448,93,1,2,8,North,Card,No
+10186,42,26,Month-to-month,Standard,58,1508,71,4,0,2,South,Cash voucher,Yes
+10187,26,24,One year,Standard,65,1560,86,1,2,3,South,Card,No
+10188,80,35,Two year,Standard,71,2485,48,2,1,4,Central,Card,No
+10189,46,47,Two year,Standard,74,3478,64,1,0,4,North,Bank transfer,No
+10190,49,28,Month-to-month,Standard,59,1652,93,1,0,9,East,Card,No
+10191,48,30,One year,Premium,101,3030,75,1,0,6,East,Card,No
+10192,58,57,Month-to-month,Premium,95,5415,85,1,0,,South,Bank transfer,No
+10193,54,13,One year,Standard,56,728,46,2,0,6,East,Card,No
+10194,60,21,Month-to-month,Basic,36,756,44,1,1,9,Central,Card,No
+10195,42,32,One year,Basic,37,1184,1,2,0,10,North,Bank transfer,No
+10196,36,20,Two year,Basic,31,620,71,0,0,9,East,Card,No
+10197,62,42,Month-to-month,Basic,49,2058,13,1,0,9,Central,Cash voucher,No
+10198,66,9,Month-to-month,Basic,28,252,39,0,2,8,Central,Card,No
+10199,55,16,Month-to-month,Premium,101,1616,41,3,0,4,North,Card,No
+10200,49,45,Month-to-month,Basic,39,1755,33,4,0,6,South,Card,No
+10201,48,15,Month-to-month,Standard,66,990,111,2,2,5,South,Card,No
+10202,19,31,Two year,Basic,27,837,21,1,0,7,North,Card,No
+10203,39,40,One year,Standard,75,3000,67,1,0,6,North,Cash voucher,No
+10204,61,19,Month-to-month,Standard,66,1254,42,3,0,5,North,Card,Yes
+10205,46,28,Month-to-month,Basic,32,896,59,2,1,7,North,Card,No
+10206,29,44,Two year,Standard,60,2640,70,2,3,4,North,Card,No
+10207,53,37,Month-to-month,Standard,62,2294,95,6,0,3,South,Bank transfer,No
+10208,49,34,One year,Basic,41,1394,70,4,0,2,Central,Card,No
+10209,42,33,Two year,Premium,100,3300,89,2,0,6,North,Card,No
+10210,61,10,One year,Premium,104,1040,105,2,1,4,West,Bank transfer,No
+10211,18,26,Month-to-month,Basic,30,780,57,3,2,6,East,Card,No
+10212,72,18,One year,Basic,28,504,69,3,1,,South,Cash voucher,No
+10213,32,67,Month-to-month,Standard,60,4020,64,1,0,7,Central,Card,No
+10214,55,38,Month-to-month,Basic,35,1330,52,1,0,6,West,Cash voucher,No
+10215,46,25,Month-to-month,Premium,109,2725,105,2,1,3,West,Card,Yes
+10216,39,58,One year,Standard,70,4060,46,1,1,6,Central,Card,No
+10217,51,22,One year,Standard,65,1430,61,0,1,7,North,Card,No
+10218,64,24,One year,Standard,63,1512,83,0,0,9,South,Card,No
+10219,44,31,Two year,Basic,38,1178,23,2,0,6,South,Card,No
+10220,18,49,Two year,Standard,54,2646,41,1,0,6,East,Bank transfer,No
+10221,57,44,Two year,Premium,99,4356,131,1,1,9,North,Cash voucher,No
+10222,46,41,Month-to-month,Premium,96,3936,155,3,0,5,South,Card,No
+10223,56,65,One year,Standard,72,4680,85,2,0,7,West,Cash voucher,No
+10224,41,33,Month-to-month,Standard,58,1914,61,2,0,6,East,Bank transfer,Yes
+10225,52,35,Two year,Premium,109,3815,93,4,0,7,East,Bank transfer,No
+10226,52,40,Two year,Basic,26,1040,56,2,0,3,West,Bank transfer,No
+10227,65,30,Month-to-month,Premium,109,3270,117,0,0,4,West,Card,No
+10228,54,42,Month-to-month,Standard,67,2814,89,0,1,9,East,Card,No
+10229,27,15,Month-to-month,Basic,21,315,63,5,1,3,West,Card,No
+10230,30,8,Two year,Standard,59,472,110,0,0,10,East,Card,No
+10231,21,27,Two year,Basic,41,1107,15,2,1,4,South,Bank transfer,No
+10232,55,45,One year,Premium,105,4725,87,3,1,7,Central,Bank transfer,No
+10233,44,42,One year,Premium,96,4032,95,0,1,7,West,Card,No
+10234,44,56,Two year,Standard,54,3024,22,0,1,7,North,Card,No
+10235,31,27,Month-to-month,Basic,43,1161,45,0,1,8,South,Card,No
+10236,66,51,Month-to-month,Premium,93,4743,114,0,0,8,North,Card,No
+10237,59,32,One year,Standard,60,1920,81,3,0,5,North,Card,No
+10238,50,40,Month-to-month,Standard,60,2400,60,2,1,5,South,Card,No
+10239,54,35,Month-to-month,Standard,74,2590,40,1,0,6,North,Bank transfer,No
+10240,70,30,Two year,Premium,95,2850,112,4,0,3,South,Card,No
+10241,58,13,Month-to-month,Standard,52,676,64,4,0,3,North,Cash voucher,Yes
+10242,36,41,Month-to-month,Standard,61,2501,32,0,0,9,West,Card,No
+10243,52,32,Month-to-month,Basic,31,992,46,1,0,6,East,Card,No
+10244,38,27,Two year,Basic,43,1161,14,0,2,5,North,Card,No
+10245,45,36,Month-to-month,Standard,69,2484,85,1,0,6,West,Card,No
+10246,62,40,One year,Basic,30,1200,4,2,2,6,North,Card,No
+10247,53,56,One year,Standard,76,4256,121,3,1,2,North,Card,No
+10248,48,35,Month-to-month,Basic,29,1015,38,4,0,4,South,Card,No
+10249,55,37,One year,Standard,54,1998,49,3,0,4,West,Card,No
+10250,57,29,Two year,Standard,66,1914,54,0,0,4,Central,Card,No
+10251,29,18,One year,Standard,61,1098,74,0,1,8,Central,Card,No
+10252,33,33,One year,Basic,42,1386,26,2,0,6,West,Cash voucher,No
+10253,56,26,One year,Standard,70,1820,97,2,1,7,North,Card,No
+10254,36,68,Month-to-month,Basic,46,3128,28,3,0,4,Central,Card,No
+10255,48,20,Two year,Premium,99,1980,65,3,1,2,Central,Card,Yes
+10256,51,31,Month-to-month,Standard,67,2077,46,1,2,6,East,Bank transfer,No
+10257,52,69,Month-to-month,Premium,107,7383,117,2,0,5,West,Bank transfer,No
+10258,61,61,One year,Basic,34,2074,71,1,1,6,Central,Card,No
+10259,33,33,One year,Standard,68,2244,76,3,1,4,West,Bank transfer,No
+10260,36,13,One year,Basic,30,390,8,2,1,8,North,Bank transfer,No
+10261,61,31,One year,Basic,20,620,31,1,2,10,Central,Card,No
+10262,37,20,Month-to-month,Standard,65,1300,17,4,1,1,West,Card,Yes
+10263,52,26,One year,Basic,32,832,21,1,1,5,East,Card,No
+10264,25,18,Month-to-month,Basic,47,846,16,2,1,5,South,Bank transfer,No
+10265,53,24,Month-to-month,Standard,65,1560,70,1,0,6,South,Card,No
+10266,61,58,Month-to-month,Standard,53,3074,42,2,1,4,South,Cash voucher,No
+10267,50,48,Two year,Basic,35,1680,91,1,1,7,North,Card,No
+10268,22,10,Month-to-month,Standard,63,630,70,4,0,4,Central,Bank transfer,No
+10269,36,20,Month-to-month,Basic,28,560,9,4,0,,North,Card,Yes
+10270,69,43,Month-to-month,Standard,57,2451,45,3,1,6,North,Bank transfer,No
+10271,57,20,One year,Standard,55,1100,30,1,0,8,East,Cash voucher,No
+10272,29,49,Month-to-month,Premium,98,4802,102,1,0,5,Central,Card,No
+10273,50,36,Month-to-month,Basic,40,1440,45,1,2,8,West,Bank transfer,No
+10274,55,56,Month-to-month,Basic,47,2632,42,2,1,7,North,Bank transfer,No
+10275,43,39,One year,Standard,68,2652,63,1,1,6,South,Card,No
+10276,22,47,Two year,Standard,62,2914,60,1,0,4,Central,Card,No
+10277,52,14,Month-to-month,Standard,59,826,37,3,0,1,Central,Card,Yes
+10278,30,35,Month-to-month,Standard,64,2240,72,2,1,6,West,Bank transfer,No
+10279,27,30,Month-to-month,Premium,111,3330,97,3,3,3,South,Card,Yes
+10280,33,13,Two year,Basic,23,299,60,0,3,8,East,Bank transfer,No
+10281,62,36,Month-to-month,Standard,63,2268,26,1,1,7,East,Card,No
+10282,29,36,Month-to-month,Basic,43,1548,56,1,0,8,North,Card,No
+10283,39,33,Month-to-month,Premium,105,3465,87,1,0,6,East,Card,No
+10284,54,37,One year,Standard,76,2812,48,0,0,8,Central,Bank transfer,No
+10285,54,56,Month-to-month,Standard,60,3360,50,0,2,5,East,Card,No
+10286,45,27,Month-to-month,Basic,40,1080,35,1,0,4,North,Card,No
+10287,40,47,One year,Standard,53,2491,47,0,0,5,West,Bank transfer,No
+10288,52,43,Month-to-month,Basic,30,1290,24,0,0,6,North,Bank transfer,No
+10289,34,27,One year,Basic,34,918,29,1,0,5,Central,Card,No
+10290,31,29,One year,Standard,57,1653,86,2,0,8,West,Bank transfer,No
+10291,23,37,Month-to-month,Standard,68,2516,52,1,1,6,North,Cash voucher,No
+10292,30,19,Month-to-month,Basic,34,646,88,0,3,4,West,Card,No
+10293,33,24,One year,Premium,97,2328,76,0,0,8,North,Card,Yes
+10294,47,39,One year,Basic,27,1053,35,2,2,5,South,Bank transfer,No
+10295,45,38,Month-to-month,Premium,103,3914,90,2,0,8,North,Card,No
+10296,56,41,One year,Standard,74,3034,23,1,0,6,East,Card,No
+10297,42,59,One year,Basic,42,2478,37,2,3,6,West,Card,No
+10298,55,49,Month-to-month,Basic,41,2009,28,1,2,4,North,Bank transfer,No
+10299,27,29,Month-to-month,Basic,38,1102,22,3,1,6,West,Card,No
+10300,45,41,Two year,Premium,85,3485,90,0,1,9,North,Bank transfer,No
+10301,40,45,Month-to-month,Premium,106,4770,99,1,1,5,North,Card,No
+10302,24,35,Month-to-month,Standard,59,2065,103,2,0,8,South,Card,No
+10303,40,15,Month-to-month,Standard,64,960,79,1,0,1,West,Card,No
+10304,64,28,One year,Basic,25,700,63,1,1,7,East,Bank transfer,No
+10305,40,49,Month-to-month,Basic,43,2107,56,3,2,5,East,Bank transfer,No
+10306,54,49,One year,Premium,102,4998,90,1,0,9,South,Bank transfer,No
+10307,56,22,Month-to-month,Basic,34,748,36,0,2,2,Central,Card,No
+10308,46,31,One year,Standard,74,2294,72,1,0,7,Central,Card,No
+10309,53,15,Month-to-month,Standard,58,870,65,1,0,7,East,Card,No
+10310,39,19,Month-to-month,Premium,96,1824,122,0,3,5,East,Bank transfer,No
+10311,50,41,Month-to-month,Standard,64,2624,52,1,1,7,South,Card,No
+10312,42,38,Two year,Premium,104,3952,109,0,1,7,South,Card,No
+10313,18,33,Month-to-month,Basic,44,1452,45,1,0,6,West,Bank transfer,No
+10314,43,61,Month-to-month,Basic,32,1952,75,2,0,6,North,Card,No
+10315,64,31,Month-to-month,Basic,45,1395,23,2,0,6,Central,Card,No
+10316,45,23,One year,Basic,28,644,1,0,1,6,West,Card,No
+10317,32,20,One year,Standard,60,1200,56,2,0,9,South,Bank transfer,No
+10318,38,36,Month-to-month,Premium,108,3888,123,1,1,,South,Card,No
+10319,52,51,One year,Basic,40,2040,69,1,0,6,Central,Cash voucher,No
+10320,34,34,Month-to-month,Basic,46,1564,1,0,0,7,West,Card,No
+10321,32,34,One year,Basic,35,1190,38,1,1,5,West,Cash voucher,No
+10322,56,16,Month-to-month,Basic,27,432,44,2,0,3,North,Bank transfer,No
+10323,52,38,One year,Standard,70,2660,88,1,1,8,North,Bank transfer,No
+10324,30,36,One year,Premium,100,3600,82,2,0,7,North,Cash voucher,No
+10325,57,36,Month-to-month,Standard,63,2268,38,2,0,6,West,Card,No
+10326,36,37,Month-to-month,Standard,60,2220,62,0,1,6,West,Card,No
+10327,49,38,Two year,Basic,41,1558,32,1,1,5,Central,Card,No
+10328,45,30,One year,Standard,62,1860,58,3,0,1,South,Cash voucher,No
+10329,67,31,Month-to-month,Premium,84,2604,109,1,1,5,North,Bank transfer,No
+10330,45,47,Month-to-month,Basic,34,1598,64,1,1,9,North,Card,No
+10331,36,16,Two year,Standard,49,784,48,4,1,4,West,Card,No
+10332,64,33,Month-to-month,Premium,107,3531,72,1,1,6,South,Card,Yes
+10333,33,25,Month-to-month,Standard,69,1725,41,2,1,4,North,Card,Yes
+10334,28,13,Month-to-month,Basic,19,247,50,0,0,6,East,Card,No
+10335,48,29,Month-to-month,Premium,106,3074,79,3,1,6,South,Card,No
+10336,43,38,Month-to-month,Basic,47,1786,63,1,0,3,North,Card,No
+10337,58,29,One year,Basic,24,696,48,0,0,7,North,Card,No
+10338,46,48,Month-to-month,Standard,65,3120,83,1,0,4,North,Bank transfer,Yes
+10339,55,31,Two year,Basic,47,1457,43,2,1,4,Central,Card,No
+10340,36,54,Month-to-month,Premium,112,6048,96,0,1,7,South,Card,No
+10341,45,51,One year,Premium,106,5406,131,3,1,6,South,Card,No
+10342,52,51,One year,Standard,67,3417,119,2,2,4,East,Card,No
+10343,41,26,One year,Standard,50,1300,79,5,3,1,Central,Cash voucher,No
+10344,18,36,Two year,Standard,66,2376,78,5,1,4,Central,Cash voucher,No
+10345,62,38,One year,Basic,37,1406,44,1,0,4,South,Bank transfer,No
+10346,52,20,Two year,Standard,65,1300,74,1,2,5,South,Bank transfer,No
+10347,55,73,Two year,Standard,76,5548,66,1,1,5,North,Bank transfer,No
+10348,84,34,Month-to-month,Premium,106,3604,114,3,2,5,East,Card,No
+10349,45,33,Month-to-month,Basic,33,1089,15,1,2,4,East,Card,No
+10350,34,29,Month-to-month,Standard,73,2117,84,1,1,6,East,Bank transfer,No
+10351,46,33,One year,Standard,75,2475,42,1,0,7,East,Card,No
+10352,51,38,One year,Premium,95,3610,141,1,1,8,South,Card,No
+10353,29,16,Month-to-month,Standard,59,944,84,0,1,7,North,Bank transfer,No
+10354,49,32,One year,Basic,24,768,23,1,2,6,East,Card,No
+10355,29,42,Month-to-month,Standard,60,2520,36,1,1,7,East,Bank transfer,No
+10356,40,27,Month-to-month,Basic,31,837,54,1,1,7,West,Card,No
+10357,18,18,One year,Standard,53,954,43,3,0,4,Central,Card,No
+10358,26,27,Month-to-month,Standard,53,1431,66,0,0,5,Central,Card,Yes
+10359,41,56,Two year,Standard,77,4312,63,1,1,6,North,Card,No
+10360,36,21,One year,Basic,31,651,43,3,0,6,West,Cash voucher,No
+10361,18,58,Month-to-month,Basic,39,2262,38,0,1,6,South,Bank transfer,No
+10362,24,50,Two year,Basic,42,2100,54,0,4,3,East,Card,No
+10363,51,16,Month-to-month,Standard,50,800,6,2,0,8,North,Card,No
+10364,20,40,Month-to-month,Standard,60,2400,46,0,2,6,North,Bank transfer,No
+10365,34,32,Month-to-month,Standard,60,1920,100,0,0,7,East,Card,No
+10366,36,17,One year,Basic,36,612,59,1,0,,North,Card,No
+10367,52,28,Month-to-month,Basic,27,756,36,2,1,4,North,Bank transfer,Yes
+10368,52,43,Month-to-month,Basic,32,1376,21,1,1,4,East,Card,No
+10369,35,46,One year,Standard,58,2668,90,3,1,4,South,Bank transfer,No
+10370,53,51,One year,Premium,98,4998,62,2,1,4,North,Card,No
+10371,59,39,Month-to-month,Basic,45,1755,23,2,2,3,West,Card,No
+10372,46,46,Month-to-month,Basic,40,1840,14,3,0,3,North,Bank transfer,Yes
+10373,41,42,Month-to-month,Standard,62,2604,74,1,0,7,North,Bank transfer,No
+10374,51,26,Two year,Premium,111,2886,100,2,0,7,South,Card,No
+10375,47,43,Month-to-month,Premium,114,4902,94,6,1,2,North,Cash voucher,Yes
+10376,44,28,Month-to-month,Standard,66,1848,27,2,1,8,South,Card,No
+10377,79,46,Month-to-month,Basic,33,1518,89,4,1,4,West,Card,No
+10378,31,20,Two year,Basic,27,540,52,2,2,4,North,Card,No
+10379,51,31,One year,Premium,107,3317,73,0,1,4,South,Cash voucher,No
+10380,66,38,Month-to-month,Standard,85,3230,37,1,0,8,North,Card,No
+10381,45,52,Month-to-month,Basic,41,2132,11,2,2,1,East,Bank transfer,No
+10382,44,29,Two year,Standard,62,1798,76,3,1,5,Central,Bank transfer,No
+10383,43,50,Month-to-month,Basic,41,2050,52,1,2,6,North,Card,No
+10384,49,43,Month-to-month,Standard,70,3010,72,2,0,5,East,Cash voucher,No
+10385,47,36,One year,Basic,38,1368,51,2,1,5,South,Card,No
+10386,28,57,Month-to-month,Basic,38,2166,28,0,1,3,West,Card,No
+10387,31,52,Two year,Basic,35,1820,26,0,0,7,West,Bank transfer,No
+10388,53,51,Month-to-month,Standard,60,3060,66,4,0,,North,Card,No
+10389,60,61,Two year,Premium,117,7137,136,2,1,7,North,Bank transfer,No
+10390,18,41,Month-to-month,Standard,74,3034,56,1,1,7,West,Card,No
+10391,44,19,Month-to-month,Premium,95,1805,43,0,1,6,East,Card,No
+10392,18,26,Two year,Standard,65,1690,57,1,1,7,North,Bank transfer,No
+10393,52,36,One year,Standard,75,2700,21,2,0,5,West,Bank transfer,No
+10394,47,21,One year,Premium,95,1995,121,3,1,4,East,Cash voucher,Yes
+10395,31,14,Month-to-month,Basic,21,294,68,1,2,4,South,Card,Yes
+10396,49,49,One year,Standard,74,3626,94,1,0,5,Central,Card,No
+10397,56,39,One year,Standard,66,2574,85,2,2,6,Central,Card,No
+10398,34,28,One year,Basic,34,952,82,1,0,7,East,Bank transfer,No
+10399,74,34,Month-to-month,Premium,99,3366,69,3,0,6,East,Card,No
+10400,45,43,Month-to-month,Basic,26,1118,31,2,1,5,North,Bank transfer,No
+10401,54,27,Month-to-month,Basic,34,918,1,3,2,5,West,Bank transfer,No
+10402,44,59,One year,Basic,41,2419,29,2,1,4,North,Card,No
+10403,50,43,Month-to-month,Basic,39,1677,37,0,2,8,West,Bank transfer,No
+10404,63,11,One year,Basic,25,275,1,1,0,7,Central,Card,No
+10405,62,56,One year,Basic,47,2632,20,1,2,5,South,Card,No
+10406,56,56,Month-to-month,Premium,117,6552,107,4,1,6,East,Cash voucher,Yes
+10407,30,12,Two year,Standard,59,708,91,1,1,5,West,Bank transfer,No
+10408,39,16,Two year,Standard,71,1136,48,0,0,4,South,Card,No
+10409,39,32,Month-to-month,Premium,102,3264,101,2,0,6,East,Card,No
+10410,55,55,Month-to-month,Standard,71,3905,100,0,0,8,South,Bank transfer,No
+10411,46,49,Two year,Standard,68,3332,30,1,1,7,Central,Card,No
+10412,42,24,Two year,Standard,66,1584,90,4,2,3,Central,Bank transfer,No
+10413,77,34,Month-to-month,Standard,71,2414,85,3,0,1,North,Card,No
+10414,53,18,One year,Basic,28,504,22,1,0,7,East,Card,No
+10415,40,24,One year,Standard,55,1320,74,4,0,7,Central,Card,No
+10416,33,28,Month-to-month,Standard,49,1372,60,0,2,10,East,Card,No
+10417,48,17,Two year,Basic,27,459,21,3,0,3,East,Card,No
+10418,43,31,Month-to-month,Standard,66,2046,72,2,3,4,South,Card,Yes
+10419,46,39,Two year,Standard,59,2301,66,1,0,,South,Card,No
+10420,29,27,Month-to-month,Basic,29,783,93,0,1,,North,Card,No
+10421,40,19,One year,Standard,43,817,97,1,3,6,North,Card,No
+10422,46,44,Month-to-month,Standard,63,2772,42,2,0,6,East,Card,No
+10423,53,23,Month-to-month,Standard,64,1472,72,2,0,7,East,Cash voucher,No
+10424,40,26,Month-to-month,Basic,21,546,32,5,0,2,Central,Bank transfer,Yes
+10425,46,51,Month-to-month,Standard,65,3315,15,1,0,9,Central,Card,No
+10426,30,41,Month-to-month,Standard,62,2542,77,4,0,6,North,Bank transfer,No
+10427,45,26,Month-to-month,Basic,30,780,4,4,0,2,Central,Card,Yes
+10428,32,16,Two year,Basic,31,496,20,3,2,3,West,Card,No
+10429,55,14,Month-to-month,Premium,98,1372,96,1,0,6,Central,Card,No
+10430,38,50,Month-to-month,Basic,37,1850,6,3,1,3,West,Bank transfer,Yes
+10431,47,23,Month-to-month,Standard,61,1403,77,3,2,6,North,Card,No
+10432,55,37,One year,Standard,70,2590,86,2,2,4,South,Card,No
+10433,36,41,One year,Basic,28,1148,49,1,1,6,North,Card,No
+10434,48,14,One year,Standard,64,896,36,0,0,7,South,Card,No
+10435,18,20,Two year,Basic,17,340,74,1,0,7,Central,Card,No
+10436,55,41,Month-to-month,Standard,70,2870,84,0,0,6,Central,Card,No
+10437,48,28,Month-to-month,Premium,97,2716,87,1,1,7,North,Card,Yes
+10438,33,30,One year,Standard,70,2100,79,0,0,6,Central,Card,No
+10439,42,15,Two year,Standard,58,870,94,1,0,6,North,Card,No
+10440,18,30,Month-to-month,Premium,106,3180,96,0,1,4,North,Bank transfer,No
+10441,34,20,One year,Standard,53,1060,45,2,1,5,East,Card,No
+10442,27,33,Month-to-month,Basic,36,1188,1,0,1,8,North,Bank transfer,No
+10443,63,30,Month-to-month,Standard,52,1560,38,2,0,7,East,Cash voucher,No
+10444,38,19,Month-to-month,Standard,71,1349,49,1,0,5,North,Bank transfer,No
+10445,52,39,One year,Standard,56,2184,42,2,1,,Central,Bank transfer,No
+10446,52,47,Two year,Basic,36,1692,26,1,1,7,South,Card,No
+10447,55,48,Month-to-month,Basic,29,1392,27,0,0,8,Central,Card,No
+10448,34,44,Month-to-month,Basic,24,1056,62,2,1,7,West,Card,No
+10449,55,51,One year,Premium,110,5610,180,2,0,6,South,Card,No
+10450,34,24,Month-to-month,Premium,98,2352,65,0,0,10,South,Card,No
+10451,38,43,Month-to-month,Basic,30,1290,25,1,2,2,Central,Bank transfer,No
+10452,54,38,Month-to-month,Standard,59,2242,76,2,0,8,South,Card,No
+10453,46,30,Two year,Standard,65,1950,55,0,1,7,North,Card,No
+10454,53,43,Month-to-month,Basic,39,1677,5,1,0,9,Central,Card,No
+10455,59,53,Two year,Standard,72,3816,115,2,1,7,West,Card,No
+10456,46,50,Two year,Premium,106,5300,113,5,0,2,East,Card,No
+10457,43,20,Two year,Standard,64,1280,41,0,1,4,Central,Card,No
+10458,52,47,Month-to-month,Standard,67,3149,58,0,1,5,Central,Bank transfer,No
+10459,32,49,Month-to-month,Premium,104,5096,116,3,2,5,Central,Card,Yes
+10460,39,15,Month-to-month,Premium,110,1650,71,2,1,5,Central,Bank transfer,No
+10461,42,57,Two year,Premium,115,6555,77,2,2,4,East,Bank transfer,Yes
+10462,49,45,One year,Standard,70,3150,49,2,0,6,East,Cash voucher,No
+10463,20,45,Month-to-month,Standard,57,2565,47,0,1,6,West,Card,No
+10464,51,38,Month-to-month,Premium,114,4332,61,1,2,5,West,Card,No
+10465,35,18,Two year,Basic,35,630,64,0,1,6,West,Card,No
+10466,36,26,Month-to-month,Basic,39,1014,39,2,1,4,South,Card,No
+10467,60,46,One year,Standard,56,2576,48,1,0,6,West,Bank transfer,No
+10468,24,36,Month-to-month,Basic,54,1944,16,4,3,1,North,Card,Yes
+10469,31,49,One year,Standard,70,3430,111,0,1,6,North,Card,No
+10470,25,12,Two year,Premium,101,1212,150,5,0,2,South,Card,No
+10471,50,41,Two year,Standard,65,2665,76,0,0,7,North,Card,No
+10472,46,26,Month-to-month,Standard,55,1430,24,0,1,7,Central,Card,No
+10473,45,29,One year,Premium,118,3422,91,3,0,5,West,Bank transfer,No
+10474,34,21,One year,Premium,104,2184,123,1,2,4,Central,Card,Yes
+10475,46,40,One year,Standard,51,2040,67,3,0,5,East,Card,No
+10476,44,20,Month-to-month,Premium,104,2080,88,1,0,5,West,Bank transfer,Yes
+10477,41,45,One year,Basic,41,1845,11,2,2,3,Central,Card,No
+10478,39,32,Month-to-month,Standard,70,2240,69,1,1,5,East,Bank transfer,No
+10479,40,57,Month-to-month,Basic,43,2451,19,3,1,5,North,Card,No
+10480,38,28,One year,Basic,33,924,40,1,0,5,North,Card,No
+10481,36,27,One year,Standard,72,1944,76,1,3,2,North,Bank transfer,Yes
+10482,30,28,Month-to-month,Basic,23,644,1,0,2,5,East,Cash voucher,No
+10483,37,22,Month-to-month,Basic,26,572,89,0,0,6,North,Bank transfer,No
+10484,32,27,Month-to-month,Standard,62,1674,77,0,0,3,East,Bank transfer,No
+10485,25,38,Month-to-month,Standard,59,2242,89,1,3,4,East,Card,No
+10486,40,44,One year,Premium,95,4180,95,0,1,7,Central,Card,No
+10487,51,42,Month-to-month,Basic,33,1386,42,1,1,3,Central,Card,No
+10488,50,36,One year,Premium,110,3960,56,3,0,2,East,Card,No
+10489,46,32,Month-to-month,Standard,67,2144,67,2,0,5,North,Bank transfer,No
+10490,35,15,Month-to-month,Standard,59,885,84,1,0,8,North,Bank transfer,No
+10491,37,34,One year,Premium,96,3264,107,2,0,6,North,Bank transfer,No
+10492,21,52,One year,Premium,110,5720,126,1,0,6,North,Bank transfer,No
+10493,42,30,One year,Basic,27,810,29,1,1,4,South,Bank transfer,No
+10494,45,39,Month-to-month,Premium,99,3861,113,1,2,4,North,Card,Yes
+10495,26,23,Two year,Basic,31,713,21,3,0,3,Central,Card,No
+10496,53,36,Month-to-month,Standard,59,2124,10,1,0,6,East,Cash voucher,No
+10497,47,36,One year,Standard,73,2628,51,3,1,3,South,Card,No
+10498,65,61,Month-to-month,Basic,30,1830,25,1,0,7,East,Card,No
+10499,37,16,Month-to-month,Standard,61,976,57,0,0,3,South,Bank transfer,No
+10500,46,38,Two year,Standard,55,2090,82,1,0,4,West,Bank transfer,No
+10501,44,42,Month-to-month,Basic,43,1806,48,1,2,4,Central,Card,No
+10502,18,27,Month-to-month,Basic,26,702,61,0,3,6,West,Card,No
+10503,38,51,Month-to-month,Basic,45,2295,63,4,0,4,Central,Bank transfer,No
+10504,39,16,Month-to-month,Premium,99,1584,87,2,0,5,Central,Bank transfer,Yes
+10505,29,26,Two year,Standard,63,1638,100,3,0,3,East,Bank transfer,No
+10506,43,38,Month-to-month,Premium,99,3762,78,4,0,6,East,Cash voucher,No
+10507,54,49,One year,Standard,55,2695,88,1,1,5,North,Bank transfer,No
+10508,43,23,Two year,Basic,37,851,45,1,2,8,Central,Card,No
+10509,51,36,Month-to-month,Standard,66,2376,57,4,1,4,North,Card,Yes
+10510,33,24,Month-to-month,Basic,28,672,41,1,0,7,South,Card,No
+10511,45,37,One year,Standard,68,2516,72,0,1,5,East,Card,No
+10512,37,16,Two year,Standard,62,992,44,3,0,5,East,Card,No
+10513,47,53,Month-to-month,Premium,106,5618,54,0,0,10,South,Cash voucher,No
+10514,41,31,Month-to-month,Basic,27,837,40,2,0,4,South,Card,No
+10515,50,33,One year,Premium,102,3366,89,1,2,5,West,Card,No
+10516,36,75,Month-to-month,Standard,70,5250,73,0,3,4,Central,Bank transfer,No
+10517,61,14,Month-to-month,Premium,91,1274,72,2,1,,West,Card,No
+10518,38,47,Two year,Standard,66,3102,120,0,0,8,East,Card,No
+10519,30,32,Two year,Standard,64,2048,76,0,0,5,Central,Card,No
+10520,44,27,One year,Basic,35,945,72,1,0,8,West,Card,No
+10521,41,21,One year,Standard,54,1134,73,3,0,6,Central,Card,No
+10522,51,17,One year,Premium,102,1734,113,2,1,5,North,Card,Yes
+10523,50,27,Month-to-month,Basic,32,864,63,1,1,5,West,Card,No
+10524,26,25,Month-to-month,Basic,27,675,25,3,2,2,East,Card,Yes
+10525,59,47,Month-to-month,Basic,37,1739,29,2,0,4,North,Bank transfer,No
+10526,55,34,Month-to-month,Standard,64,2176,95,0,1,5,South,Cash voucher,No
+10527,34,15,One year,Basic,35,525,8,0,0,7,South,Card,No
+10528,43,27,Month-to-month,Standard,74,1998,113,1,1,,South,Card,No
+10529,50,31,Month-to-month,Premium,98,3038,106,1,1,5,Central,Bank transfer,No
+10530,20,46,Month-to-month,Standard,75,3450,72,1,0,7,North,Card,Yes
+10531,50,16,One year,Premium,111,1776,104,2,2,5,Central,Card,Yes
+10532,58,14,One year,Standard,63,882,80,0,0,,South,Card,No
+10533,38,28,One year,Basic,20,560,60,0,0,5,South,Bank transfer,No
+10534,33,69,Two year,Basic,49,3381,24,4,0,5,East,Cash voucher,No
+10535,24,31,One year,Basic,31,961,74,4,0,4,Central,Bank transfer,No
+10536,37,15,Month-to-month,Standard,56,840,65,2,1,6,West,Bank transfer,No
+10537,49,56,Month-to-month,Basic,47,2632,23,1,2,7,Central,Card,No
+10538,29,15,Month-to-month,Basic,24,360,22,1,1,6,West,Card,No
+10539,18,19,Month-to-month,Premium,112,2128,113,3,0,6,North,Card,Yes
+10540,42,18,Two year,Standard,60,1080,64,3,5,1,Central,Card,Yes
+10541,35,22,One year,Standard,55,1210,66,3,0,5,South,Card,No
+10542,39,49,One year,Standard,68,3332,105,2,1,4,South,Card,No
+10543,30,36,Two year,Premium,117,4212,90,1,1,6,West,Card,No
+10544,51,14,Two year,Basic,25,350,9,2,2,4,South,Card,No
+10545,28,51,Month-to-month,Basic,33,1683,29,1,0,8,North,Card,No
+10546,54,11,Month-to-month,Standard,67,737,73,4,0,5,East,Card,No
+10547,34,27,One year,Standard,67,1809,40,4,2,4,West,Card,Yes
+10548,36,31,Month-to-month,Premium,109,3379,81,2,2,8,South,Bank transfer,No
+10549,38,36,Month-to-month,Premium,96,3456,113,0,1,8,East,Card,No
+10550,58,29,Month-to-month,Premium,100,2900,129,3,0,5,Central,Card,Yes
+10551,29,23,Month-to-month,Standard,69,1587,65,3,1,4,West,Bank transfer,Yes
+10552,57,17,One year,Standard,70,1190,126,1,0,9,West,Card,No
+10553,49,24,Month-to-month,Standard,71,1704,54,1,0,7,North,Bank transfer,No
+10554,45,52,One year,Premium,102,5304,101,1,0,4,Central,Card,No
+10555,19,64,Month-to-month,Standard,79,5056,79,1,2,5,North,Card,No
+10556,48,16,Month-to-month,Standard,65,1040,88,0,0,8,South,Card,No
+10557,41,27,Month-to-month,Basic,24,648,52,1,1,6,East,Cash voucher,No
+10558,50,44,One year,Standard,76,3344,96,1,1,5,Central,Card,No
+10559,24,40,Month-to-month,Standard,62,2480,25,2,0,6,South,Bank transfer,Yes
+10560,41,40,Month-to-month,Basic,50,2000,5,1,2,4,South,Bank transfer,No
+10561,35,40,Month-to-month,Premium,104,4160,47,1,1,5,West,Card,No
+10562,48,42,Month-to-month,Basic,37,1554,73,1,0,7,North,Card,No
+10563,53,28,Month-to-month,Standard,66,1848,65,0,0,7,South,Bank transfer,No
+10564,43,49,Month-to-month,Standard,55,2695,19,0,0,7,South,Bank transfer,No
+10565,39,36,Month-to-month,Standard,62,2232,57,2,0,6,North,Card,Yes
+10566,31,37,Month-to-month,Premium,122,4514,121,2,1,3,South,Card,No
+10567,43,30,Month-to-month,Premium,102,3060,62,0,1,,West,Bank transfer,No
+10568,38,43,One year,Standard,62,2666,92,3,0,,East,Cash voucher,No
+10569,55,37,Month-to-month,Standard,55,2035,75,2,1,4,West,Card,No
+10570,38,60,Month-to-month,Premium,108,6480,67,1,1,7,West,Cash voucher,No
+10571,34,39,Month-to-month,Standard,64,2496,63,3,0,5,South,Bank transfer,No
+10572,27,41,Month-to-month,Basic,40,1640,94,3,0,6,East,Bank transfer,No
+10573,50,27,One year,Standard,67,1809,104,0,0,,North,Card,No
+10574,23,25,Two year,Standard,70,1750,88,1,0,9,Central,Bank transfer,No
+10575,18,21,Month-to-month,Basic,34,714,32,3,0,6,North,Bank transfer,No
+10576,65,28,One year,Standard,56,1568,133,0,1,6,North,Card,No
+10577,29,33,Month-to-month,Standard,71,2343,118,2,0,8,Central,Bank transfer,No
+10578,36,27,Month-to-month,Standard,68,1836,97,2,1,7,East,Bank transfer,No
+10579,50,33,Month-to-month,Standard,71,2343,29,1,0,9,North,Cash voucher,No
+10580,33,38,Two year,Basic,40,1520,29,2,0,3,Central,Bank transfer,No
+10581,33,49,Month-to-month,Standard,74,3626,71,4,1,6,North,Card,No
+10582,18,25,Month-to-month,Premium,112,2800,100,1,0,6,Central,Card,No
+10583,67,30,Month-to-month,Basic,25,750,77,2,0,4,West,Card,No
+10584,38,37,One year,Standard,57,2109,124,6,3,1,West,Card,No
+10585,50,47,Month-to-month,Standard,65,3055,112,1,2,2,North,Card,No
+10586,32,68,Month-to-month,Basic,30,2040,15,6,0,3,West,Card,No
+10587,48,44,Two year,Premium,114,5016,107,1,1,6,West,Card,No
+10588,20,16,One year,Standard,52,832,114,6,2,3,Central,Card,No
+10589,44,73,One year,Premium,116,8468,118,2,1,7,East,Bank transfer,No
+10590,38,37,One year,Standard,71,2627,101,2,0,6,North,Card,No
+10591,44,46,Month-to-month,Standard,67,3082,29,0,0,7,South,Card,No
+10592,25,15,Two year,Basic,23,345,13,1,0,6,West,Bank transfer,No
+10593,47,49,One year,Basic,33,1617,49,4,0,1,North,Card,Yes
+10594,57,35,Month-to-month,Standard,49,1715,65,2,1,4,West,Bank transfer,No
+10595,33,43,Month-to-month,Standard,57,2451,73,0,0,9,North,Card,No
+10596,38,56,Month-to-month,Standard,72,4032,102,1,2,6,South,Card,No
+10597,26,62,One year,Basic,43,2666,55,2,1,7,South,Card,No
+10598,37,9,Month-to-month,Basic,28,252,22,0,0,8,Central,Card,Yes
+10599,28,26,Two year,Basic,32,832,53,0,1,8,East,Bank transfer,No
+10600,21,28,Two year,Basic,27,756,34,3,1,3,East,Card,Yes
+10601,33,23,One year,Basic,35,805,35,1,3,7,East,Bank transfer,No
+10602,55,62,Month-to-month,Premium,118,7316,146,3,1,4,South,Card,Yes
+10603,39,18,One year,Standard,60,1080,91,4,0,2,East,Bank transfer,No
+10604,42,30,Month-to-month,Standard,73,2190,27,2,0,4,West,Cash voucher,No
+10605,47,49,Two year,Standard,65,3185,67,2,1,7,West,Card,No
+10606,40,15,Two year,Basic,20,300,54,1,0,7,West,Card,No
+10607,56,54,Month-to-month,Standard,63,3402,44,2,1,8,South,Card,No
+10608,53,10,Month-to-month,Basic,26,260,60,0,1,8,North,Card,No
+10609,47,23,Month-to-month,Premium,114,2622,78,1,1,6,Central,Card,No
+10610,20,38,Month-to-month,Basic,24,912,66,0,0,6,West,Card,No
+10611,55,72,Month-to-month,Basic,40,2880,56,0,0,6,West,Card,No
+10612,42,34,Month-to-month,Standard,64,2176,89,2,1,8,Central,Cash voucher,No
+10613,32,39,One year,Standard,75,2925,35,3,4,8,North,Card,No
+10614,34,38,Month-to-month,Basic,30,1140,27,1,0,8,East,Bank transfer,No
+10615,33,22,Month-to-month,Basic,39,858,39,1,0,7,East,Cash voucher,No
+10616,27,22,Month-to-month,Basic,19,418,76,1,1,8,East,Card,No
+10617,35,38,One year,Basic,44,1672,31,4,1,5,West,Cash voucher,No
+10618,60,46,Month-to-month,Standard,70,3220,59,0,1,4,Central,Cash voucher,No
+10619,30,16,Month-to-month,Premium,86,1376,69,0,0,4,North,Card,No
+10620,44,31,One year,Premium,108,3348,75,0,0,5,South,Card,No
+10621,62,42,Month-to-month,Standard,52,2184,72,2,0,7,East,Card,No
+10622,41,36,Two year,Basic,37,1332,87,3,0,5,South,Bank transfer,No
+10623,20,34,Month-to-month,Standard,56,1904,84,0,0,9,North,Cash voucher,No
+10624,31,72,One year,Basic,40,2880,1,2,1,4,West,Card,No
+10625,47,21,Month-to-month,Standard,51,1071,78,3,2,5,North,Bank transfer,No
+10626,43,26,Month-to-month,Basic,25,650,44,2,0,9,Central,Card,No
+10627,45,26,Month-to-month,Premium,94,2444,118,0,2,6,North,Card,No
+10628,35,11,One year,Basic,29,319,44,1,1,6,South,Card,No
+10629,64,37,Month-to-month,Basic,32,1184,75,4,0,6,North,Card,No
+10630,54,39,Two year,Premium,108,4212,107,1,0,6,East,Card,No
+10631,32,31,Month-to-month,Standard,58,1798,54,1,0,9,West,Card,No
+10632,36,55,One year,Basic,54,2970,69,0,1,8,West,Bank transfer,No
+10633,54,55,Month-to-month,Premium,99,5445,89,1,1,6,West,Card,No
+10634,30,29,Month-to-month,Standard,55,1595,43,1,0,5,East,Bank transfer,No
+10635,46,36,Month-to-month,Standard,65,2340,87,5,0,4,West,Bank transfer,Yes
+10636,38,49,Two year,Basic,37,1813,89,1,2,4,North,Cash voucher,No
+10637,50,35,Two year,Basic,32,1120,69,1,0,7,West,Card,No
+10638,44,42,Month-to-month,Basic,37,1554,54,3,0,5,West,Card,Yes
+10639,46,38,Two year,Premium,92,3496,87,3,0,6,Central,Card,No
+10640,35,14,Month-to-month,Standard,49,686,39,2,0,8,West,Card,No
+10641,41,11,One year,Premium,104,1144,91,2,0,,East,Bank transfer,No
+10642,44,35,Two year,Standard,53,1855,71,2,1,5,South,Card,No
+10643,56,36,One year,Basic,23,828,77,3,1,3,North,Card,No
+10644,29,27,Month-to-month,Premium,112,3024,70,2,1,3,North,Cash voucher,Yes
+10645,54,40,One year,Basic,22,880,1,3,2,4,West,Card,No
+10646,43,49,Month-to-month,Premium,115,5635,81,3,3,3,North,Card,No
+10647,69,12,Month-to-month,Standard,67,804,63,0,1,8,East,Card,Yes
+10648,28,34,Two year,Premium,109,3706,49,2,2,6,East,Card,No
+10649,49,47,Month-to-month,Premium,99,4653,96,4,0,3,South,Card,Yes
+10650,43,38,Two year,Standard,74,2812,37,2,2,4,South,Card,No
+10651,45,20,Month-to-month,Basic,24,480,37,3,0,6,East,Card,No
+10652,54,14,Two year,Premium,99,1386,92,2,0,6,South,Bank transfer,No
+10653,52,38,Month-to-month,Premium,100,3800,112,2,2,4,South,Card,No
+10654,33,37,Month-to-month,Basic,36,1332,57,3,1,3,Central,Cash voucher,No
+10655,51,24,Month-to-month,Premium,106,2544,75,4,2,4,North,Card,Yes
+10656,23,17,Month-to-month,Premium,94,1598,121,1,0,10,Central,Card,Yes
+10657,48,59,Two year,Standard,69,4071,45,1,1,6,East,Card,No
+10658,38,20,One year,Standard,52,1040,40,3,0,7,Central,Bank transfer,No
+10659,50,45,Month-to-month,Standard,72,3240,87,0,3,5,East,Card,No
+10660,51,36,Month-to-month,Standard,77,2772,52,4,1,1,West,Card,Yes
+10661,34,22,Two year,Standard,76,1672,86,1,0,4,North,Card,No
+10662,53,40,Two year,Premium,106,4240,134,6,0,1,East,Card,No
+10663,25,39,Month-to-month,Basic,48,1872,10,1,1,6,West,Bank transfer,No
+10664,53,32,Month-to-month,Standard,62,1984,11,0,0,8,West,Card,No
+10665,20,41,Month-to-month,Standard,69,2829,75,0,2,8,East,Card,No
+10666,30,19,Month-to-month,Standard,66,1254,58,1,0,,West,Card,No
+10667,34,49,One year,Basic,44,2156,46,2,2,3,North,Card,Yes
+10668,43,46,Month-to-month,Standard,62,2852,8,0,0,7,North,Card,No
+10669,46,25,Month-to-month,Standard,66,1650,4,2,0,5,South,Card,No
+10670,23,47,Month-to-month,Basic,30,1410,64,4,0,3,South,Bank transfer,No
+10671,37,42,Two year,Standard,60,2520,43,2,1,5,East,Card,No
+10672,32,19,Two year,Standard,68,1292,68,0,0,10,South,Card,No
+10673,32,17,Month-to-month,Basic,28,476,66,4,0,3,South,Bank transfer,Yes
+10674,38,34,Two year,Basic,40,1360,18,1,0,7,West,Card,No
+10675,18,24,Month-to-month,Standard,66,1584,111,1,2,6,Central,Card,No
+10676,42,23,One year,Basic,43,989,20,2,0,4,East,Card,No
+10677,43,38,Two year,Basic,27,1026,48,2,1,4,North,Card,No
+10678,41,36,Two year,Basic,52,1872,20,4,2,6,North,Cash voucher,Yes
+10679,25,39,Month-to-month,Basic,27,1053,67,1,0,5,Central,Cash voucher,No
+10680,40,33,One year,Premium,99,3267,119,3,0,6,East,Bank transfer,No
+10681,48,37,Month-to-month,Basic,37,1369,44,1,2,2,North,Card,No
+10682,53,26,Month-to-month,Standard,67,1742,116,1,2,4,West,Card,No
+10683,37,38,Month-to-month,Premium,118,4484,113,0,1,5,North,Bank transfer,No
+10684,29,23,Month-to-month,Standard,60,1380,76,0,0,5,South,Card,No
+10685,43,40,One year,Standard,63,2520,71,1,0,7,South,Card,No
+10686,36,25,Month-to-month,Standard,67,1675,107,1,0,7,East,Bank transfer,No
+10687,68,21,Two year,Basic,25,525,61,0,0,6,North,Card,No
+10688,42,11,One year,Premium,85,935,86,3,1,5,West,Card,No
+10689,18,21,Month-to-month,Basic,31,651,33,0,1,6,South,Card,No
+10690,42,35,One year,Premium,112,3920,125,2,1,5,Central,Bank transfer,No
+10691,37,42,Two year,Basic,35,1470,74,0,1,5,Central,Bank transfer,No
+10692,41,57,Month-to-month,Standard,73,4161,105,1,3,5,East,Card,No
+10693,44,75,Month-to-month,Premium,115,8625,86,3,0,4,Central,Bank transfer,No
+10694,42,20,Month-to-month,Basic,30,600,65,0,0,7,South,Card,No
+10695,39,26,Month-to-month,Basic,23,598,31,1,0,5,North,Card,No
+10696,34,61,Month-to-month,Basic,36,2196,25,2,2,6,West,Card,No
+10697,45,25,One year,Standard,66,1650,52,3,2,6,South,Card,No
+10698,34,30,Month-to-month,Basic,17,510,60,2,2,4,South,Card,Yes
+10699,32,42,Month-to-month,Standard,63,2646,85,4,0,5,North,Card,No
+10700,50,38,Month-to-month,Basic,45,1710,4,1,1,6,North,Bank transfer,No
+10701,36,31,Month-to-month,Premium,91,2821,95,3,0,5,North,Bank transfer,Yes
+10702,51,37,Month-to-month,Basic,40,1480,35,2,2,3,West,Bank transfer,No
+10703,38,35,Two year,Standard,68,2380,38,2,2,6,South,Bank transfer,No
+10704,53,32,Month-to-month,Standard,62,1984,74,0,1,7,East,Bank transfer,No
+10705,30,59,One year,Basic,28,1652,58,2,0,5,South,Bank transfer,No
+10706,19,32,Month-to-month,Standard,65,2080,44,2,0,8,East,Card,No
+10707,57,66,Month-to-month,Basic,32,2112,20,2,3,5,South,Card,No
+10708,48,43,Month-to-month,Standard,78,3354,47,0,0,6,Central,Bank transfer,No
+10709,37,38,Month-to-month,Standard,62,2356,85,3,1,6,West,Card,No
+10710,26,21,Month-to-month,Basic,39,819,25,3,0,4,West,Card,No
+10711,30,34,Month-to-month,Basic,40,1360,22,1,3,3,West,Card,No
+10712,40,13,Month-to-month,Standard,59,767,86,1,2,6,North,Bank transfer,No
+10713,50,51,One year,Basic,31,1581,69,4,2,2,Central,Cash voucher,Yes
+10714,31,9,Month-to-month,Premium,100,900,117,1,0,9,North,Card,No
+10715,39,32,Month-to-month,Premium,92,2944,101,3,1,3,Central,Cash voucher,Yes
+10716,34,49,Month-to-month,Basic,44,2156,18,1,0,9,Central,Card,No
+10717,22,40,One year,Standard,57,2280,69,1,0,7,South,Card,No
+10718,42,32,Month-to-month,Standard,69,2208,56,1,0,,West,Card,No
+10719,34,15,Month-to-month,Basic,19,285,30,2,0,5,South,Bank transfer,Yes
+10720,63,24,Month-to-month,Standard,53,1272,104,4,0,3,South,Bank transfer,No
+10721,49,14,Two year,Standard,53,742,69,1,0,6,Central,Card,No
+10722,52,23,Two year,Standard,58,1334,84,2,1,5,South,Bank transfer,No
+10723,44,48,Month-to-month,Basic,31,1488,33,0,0,7,South,Card,No
+10724,29,37,Two year,Premium,95,3515,140,2,1,6,West,Bank transfer,No
+10725,35,48,Two year,Premium,113,5424,72,3,0,,North,Card,No
+10726,33,71,Two year,Basic,40,2840,61,3,0,4,East,Bank transfer,No
+10727,49,32,Month-to-month,Basic,40,1280,1,2,0,6,East,Bank transfer,No
+10728,55,30,Month-to-month,Basic,39,1170,90,3,0,7,North,Bank transfer,Yes
+10729,32,58,One year,Basic,40,2320,36,0,0,8,South,Bank transfer,No
+10730,48,30,Month-to-month,Standard,58,1740,86,0,0,6,East,Bank transfer,No
+10731,45,22,One year,Standard,56,1232,69,3,0,7,Central,Cash voucher,No
+10732,40,33,Month-to-month,Standard,61,2013,59,1,0,5,Central,Card,No
+10733,41,27,Month-to-month,Standard,71,1917,57,0,2,5,East,Card,No
+10734,43,18,Month-to-month,Standard,57,1026,53,2,0,8,Central,Card,No
+10735,53,47,Month-to-month,Standard,61,2867,87,4,1,3,West,Card,No
+10736,63,20,Month-to-month,Standard,71,1420,33,0,1,5,North,Card,No
+10737,61,37,Month-to-month,Standard,60,2220,99,2,4,3,Central,Cash voucher,No
+10738,41,24,Two year,Premium,94,2256,100,2,0,4,South,Card,No
+10739,56,15,Month-to-month,Standard,69,1035,111,4,1,3,East,Card,Yes
+10740,20,38,Two year,Basic,33,1254,19,2,2,3,South,Card,No
+10741,38,49,Two year,Basic,46,2254,31,3,0,5,South,Card,No
+10742,54,53,Two year,Standard,76,4028,78,1,0,4,North,Cash voucher,No
+10743,26,32,Month-to-month,Basic,33,1056,37,3,0,7,West,Card,No
+10744,62,37,Month-to-month,Premium,116,4292,116,0,1,8,West,Card,No
+10745,32,44,One year,Basic,29,1276,80,2,0,4,South,Bank transfer,No
+10746,50,38,Month-to-month,Basic,45,1710,54,1,0,4,South,Card,No
+10747,47,25,Month-to-month,Standard,54,1350,48,0,0,6,South,Card,No
+10748,36,31,Month-to-month,Basic,21,651,55,0,1,7,North,Bank transfer,No
+10749,23,42,Month-to-month,Standard,64,2688,52,0,0,8,West,Card,No
+10750,37,34,Month-to-month,Premium,105,3570,81,1,0,8,South,Card,No
+10751,60,33,Month-to-month,Standard,58,1914,75,1,0,5,Central,Bank transfer,Yes
+10752,30,52,Month-to-month,Standard,77,4004,53,2,2,4,North,Card,No
+10753,43,38,Month-to-month,Basic,47,1786,45,1,3,3,Central,Card,Yes
+10754,57,25,One year,Basic,32,800,4,1,0,8,South,Card,No
+10755,34,8,Two year,Standard,53,424,69,2,1,4,East,Card,Yes
+10756,28,31,Month-to-month,Standard,58,1798,101,0,3,,Central,Card,No
+10757,48,35,Month-to-month,Basic,34,1190,25,1,3,4,South,Card,No
+10758,21,22,Month-to-month,Premium,97,2134,127,0,1,7,East,Card,No
+10759,22,17,Month-to-month,Standard,67,1139,50,0,0,6,West,Card,No
+10760,42,46,Two year,Premium,109,5014,77,1,0,5,West,Card,No
+10761,48,29,Two year,Standard,65,1885,48,0,1,9,South,Card,No
+10762,32,30,One year,Basic,29,870,14,0,1,6,East,Cash voucher,No
+10763,57,28,Two year,Basic,30,840,103,1,0,6,South,Card,No
+10764,38,41,Month-to-month,Basic,30,1230,1,1,2,8,Central,Card,No
+10765,52,34,One year,Basic,37,1258,36,2,1,3,North,Bank transfer,No
+10766,50,40,Month-to-month,Premium,112,4480,103,2,0,1,North,Bank transfer,Yes
+10767,56,44,Month-to-month,Standard,61,2684,51,3,0,4,North,Card,No
+10768,36,34,Month-to-month,Premium,114,3876,84,5,2,1,East,Card,Yes
+10769,33,34,Month-to-month,Basic,31,1054,38,3,0,6,East,Cash voucher,No
+10770,41,13,Month-to-month,Standard,67,871,78,0,1,10,East,Card,No
+10771,22,40,One year,Premium,108,4320,177,2,2,1,East,Card,No
+10772,20,13,Month-to-month,Premium,107,1391,90,3,0,6,North,Bank transfer,Yes
+10773,61,61,One year,Basic,33,2013,24,2,2,6,Central,Card,No
+10774,32,39,One year,Basic,39,1521,30,2,0,6,North,Card,No
+10775,36,15,Month-to-month,Basic,31,465,14,3,0,5,North,Card,No
+10776,52,40,One year,Basic,33,1320,21,1,0,4,Central,Card,No
+10777,37,38,Month-to-month,Basic,38,1444,52,0,0,7,South,Bank transfer,No
+10778,33,46,Month-to-month,Standard,67,3082,44,1,0,6,West,Card,No
+10779,57,28,Two year,Standard,74,2072,64,3,1,4,North,Card,No
+10780,56,27,Month-to-month,Standard,74,1998,28,1,2,5,South,Bank transfer,Yes
+10781,47,19,Month-to-month,Premium,109,2071,77,3,0,4,West,Card,No
+10782,55,47,Two year,Standard,73,3431,86,2,2,4,North,Card,No
+10783,33,54,Two year,Standard,63,3402,129,1,1,,South,Bank transfer,No
+10784,43,29,Two year,Basic,38,1102,50,1,0,9,West,Card,No
+10785,36,54,Two year,Standard,69,3726,66,2,2,6,North,Bank transfer,No
+10786,45,51,Month-to-month,Basic,44,2244,7,1,0,8,West,Card,No
+10787,47,57,One year,Basic,30,1710,19,1,0,,East,Card,No
+10788,40,52,Month-to-month,Basic,31,1612,42,4,0,4,Central,Bank transfer,Yes
+10789,52,35,Month-to-month,Premium,101,3535,94,3,1,5,East,Bank transfer,No
+10790,39,35,Month-to-month,Basic,39,1365,35,6,1,1,South,Cash voucher,Yes
+10791,62,31,Month-to-month,Basic,23,713,5,2,1,4,West,Card,No
+10792,63,24,Month-to-month,Basic,28,672,27,3,1,5,South,Card,Yes
+10793,24,27,Two year,Standard,58,1566,86,0,2,7,East,Card,No
+10794,40,33,Two year,Basic,37,1221,22,0,2,6,Central,Card,No
+10795,34,19,Month-to-month,Basic,25,475,51,1,1,3,West,Card,No
+10796,40,35,Month-to-month,Standard,52,1820,47,3,0,5,South,Card,No
+10797,18,28,Month-to-month,Basic,32,896,29,2,0,,East,Bank transfer,No
+10798,37,32,Month-to-month,Standard,53,1696,102,1,0,5,North,Bank transfer,No
+10799,39,28,Two year,Basic,31,868,37,0,1,,East,Card,No
+10800,45,51,One year,Standard,68,3468,90,5,1,2,North,Cash voucher,No
+10801,35,45,Month-to-month,Standard,76,3420,47,0,1,10,South,Card,No
+10802,49,52,Month-to-month,Premium,99,5148,76,0,0,7,South,Card,No
+10803,37,36,One year,Premium,118,4248,90,3,1,2,East,Cash voucher,No
+10804,33,31,One year,Standard,69,2139,13,1,0,5,Central,Bank transfer,No
+10805,56,42,Two year,Basic,32,1344,47,1,2,8,South,Bank transfer,No
+10806,45,11,One year,Basic,34,374,55,1,3,5,West,Bank transfer,No
+10807,41,31,One year,Basic,37,1147,35,1,2,5,East,Bank transfer,No
+10808,40,34,One year,Standard,60,2040,75,2,0,9,West,Card,No
+10809,33,51,Month-to-month,Basic,50,2550,63,1,0,6,South,Card,No
+10810,35,42,One year,Standard,69,2898,89,1,0,7,Central,Card,No
+10811,40,42,One year,Basic,37,1554,36,1,1,5,North,Card,No
+10812,37,43,Month-to-month,Standard,69,2967,106,2,1,7,Central,Card,No
+10813,64,24,Two year,Basic,46,1104,32,1,1,5,West,Bank transfer,No
+10814,37,47,Two year,Standard,61,2867,100,0,0,7,South,Card,No
+10815,22,37,Month-to-month,Standard,50,1850,62,0,1,6,East,Card,No
+10816,51,41,Month-to-month,Basic,36,1476,23,1,1,6,East,Card,No
+10817,40,28,Month-to-month,Basic,27,756,23,1,0,4,East,Card,No
+10818,30,47,Month-to-month,Premium,100,4700,100,2,2,3,North,Card,No
+10819,38,25,Month-to-month,Standard,76,1900,125,1,1,8,East,Card,No
+10820,46,22,Month-to-month,Premium,93,2046,96,1,0,4,North,Card,No
+10821,18,36,One year,Basic,38,1368,51,2,2,9,East,Card,No
+10822,36,43,Month-to-month,Premium,92,3956,113,1,0,8,West,Card,No
+10823,39,45,Two year,Basic,42,1890,41,2,3,4,West,Card,No
+10824,50,44,Month-to-month,Standard,67,2948,64,1,2,6,South,Card,No
+10825,34,31,One year,Premium,103,3193,81,2,0,5,North,Bank transfer,No
+10826,39,27,One year,Basic,34,918,52,2,0,7,North,Card,No
+10827,31,16,Month-to-month,Standard,70,1120,60,4,1,1,Central,Cash voucher,Yes
+10828,52,32,Month-to-month,Standard,62,1984,60,2,0,7,South,Card,Yes
+10829,27,25,Month-to-month,Basic,28,700,47,4,0,4,East,Bank transfer,No
+10830,42,45,One year,Premium,119,5355,50,3,3,1,South,Card,No
+10831,29,10,One year,Basic,20,200,51,3,0,8,North,Card,Yes
+10832,44,20,Month-to-month,Basic,29,580,50,2,2,3,South,Bank transfer,No
+10833,34,13,Month-to-month,Standard,56,728,5,2,2,5,South,Card,Yes
+10834,48,26,Two year,Basic,31,806,24,1,1,4,South,Bank transfer,No
+10835,31,29,Month-to-month,Premium,106,3074,134,1,0,8,North,Bank transfer,No
+10836,40,30,Month-to-month,Premium,106,3180,112,2,0,6,West,Card,No
+10837,32,51,Two year,Basic,32,1632,25,1,0,6,East,Cash voucher,No
+10838,50,39,One year,Basic,41,1599,31,3,0,2,West,Card,No
+10839,47,55,One year,Premium,122,6710,112,2,2,2,East,Card,No
+10840,29,57,Month-to-month,Premium,121,6897,96,1,0,8,East,Card,Yes
+10841,55,54,Month-to-month,Premium,119,6426,123,2,1,2,East,Card,Yes
+10842,43,24,One year,Standard,51,1224,52,1,0,7,Central,Card,No
+10843,39,40,Month-to-month,Basic,43,1720,77,1,1,8,East,Card,No
+10844,45,46,One year,Premium,121,5566,105,1,0,7,North,Card,No
+10845,45,31,Month-to-month,Standard,72,2232,48,1,1,7,East,Card,No
+10846,36,26,Two year,Basic,36,936,29,2,2,3,East,Card,No
+10847,34,22,Month-to-month,Basic,32,704,55,2,0,8,South,Cash voucher,No
+10848,31,52,Two year,Basic,39,2028,44,1,2,7,North,Bank transfer,No
+10849,29,43,Month-to-month,Basic,39,1677,17,1,0,9,West,Bank transfer,No
+10850,35,49,Two year,Premium,102,4998,91,5,3,2,Central,Card,Yes
+10851,22,40,Two year,Basic,50,2000,59,1,0,6,West,Cash voucher,No
+10852,40,43,Two year,Basic,41,1763,32,0,0,3,North,Card,No
+10853,48,24,Month-to-month,Standard,63,1512,61,3,0,9,West,Card,No
+10854,56,36,Two year,Basic,37,1332,47,1,1,4,West,Bank transfer,No
+10855,39,48,Month-to-month,Premium,106,5088,125,2,2,4,East,Bank transfer,No
+10856,43,50,Month-to-month,Premium,109,5450,127,0,2,8,East,Bank transfer,No
+10857,32,37,Month-to-month,Standard,56,2072,38,2,0,5,West,Cash voucher,No
+10858,52,30,Two year,Standard,54,1620,101,2,1,3,East,Cash voucher,No
+10859,31,11,One year,Basic,20,220,80,1,0,6,West,Bank transfer,No
+10860,48,47,Month-to-month,Basic,15,705,84,2,0,8,East,Card,No
+10861,66,46,Month-to-month,Standard,54,2484,72,0,2,5,North,Bank transfer,No
+10862,53,29,Month-to-month,Standard,56,1624,39,3,1,4,North,Card,No
+10863,27,50,Month-to-month,Standard,62,3100,23,0,0,7,South,Card,No
+10864,56,31,Two year,Premium,108,3348,96,1,0,6,North,Card,No
+10865,43,70,Month-to-month,Basic,40,2800,59,1,0,7,North,Bank transfer,No
+10866,32,34,Two year,Standard,54,1836,60,3,2,1,West,Card,No
+10867,58,31,Two year,Basic,31,961,41,4,3,3,North,Cash voucher,No
+10868,25,51,One year,Standard,65,3315,41,3,3,4,North,Bank transfer,No
+10869,58,33,One year,Basic,33,1089,63,3,2,1,North,Bank transfer,No
+10870,37,39,One year,Premium,110,4290,109,0,1,5,East,Bank transfer,No
+10871,66,42,Month-to-month,Standard,63,2646,115,0,1,6,East,Card,No
+10872,58,58,Month-to-month,Basic,33,1914,47,2,0,5,Central,Card,No
+10873,54,20,Month-to-month,Standard,67,1340,75,2,1,4,North,Cash voucher,No
+10874,41,19,One year,Premium,108,2052,156,1,1,6,South,Card,No
+10875,21,40,One year,Basic,21,840,78,0,1,8,East,Card,No
+10876,46,28,Two year,Basic,42,1176,25,1,3,4,South,Card,No
+10877,38,41,Two year,Premium,100,4100,76,5,1,2,South,Card,No
+10878,59,36,Month-to-month,Standard,55,1980,43,4,2,2,West,Card,No
+10879,55,33,Month-to-month,Basic,42,1386,28,1,0,,North,Cash voucher,Yes
+10880,37,18,One year,Standard,54,972,22,6,0,1,North,Cash voucher,Yes
+10881,73,43,One year,Standard,60,2580,89,2,0,7,North,Bank transfer,No
+10882,50,38,One year,Premium,119,4522,75,3,1,5,North,Bank transfer,Yes
+10883,38,41,Month-to-month,Basic,45,1845,113,2,2,5,West,Card,No
+10884,57,31,Two year,Standard,51,1581,53,2,0,4,South,Bank transfer,No
+10885,29,37,Month-to-month,Standard,79,2923,56,2,1,5,West,Card,No
+10886,32,18,Month-to-month,Premium,101,1818,89,3,1,4,East,Card,Yes
+10887,48,56,Month-to-month,Basic,26,1456,54,2,0,6,West,Card,No
+10888,45,52,Month-to-month,Standard,83,4316,49,1,0,8,East,Cash voucher,No
+10889,45,27,One year,Basic,30,810,55,1,1,3,North,Bank transfer,No
+10890,24,36,One year,Basic,37,1332,16,0,0,7,North,Cash voucher,No
+10891,60,28,One year,Premium,106,2968,106,0,0,5,East,Card,No
+10892,56,46,One year,Standard,66,3036,50,3,1,4,Central,Card,No
+10893,45,27,Two year,Premium,111,2997,145,2,1,5,North,Card,No
+10894,33,53,Month-to-month,Premium,101,5353,73,1,0,7,South,Card,No
+10895,35,14,Two year,Standard,66,924,24,3,2,4,South,Bank transfer,Yes
+10896,49,25,Two year,Standard,61,1525,96,0,0,8,East,Card,No
+10897,34,34,One year,Standard,71,2414,68,1,1,6,South,Card,No
+10898,68,41,One year,Standard,73,2993,55,2,0,6,North,Bank transfer,No
+10899,29,15,Two year,Basic,35,525,53,2,1,7,West,Card,No
+10900,32,32,Month-to-month,Standard,69,2208,79,2,4,1,Central,Bank transfer,Yes
