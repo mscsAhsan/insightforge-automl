@@ -1,105 +1,228 @@
-# InsightForge AutoML
+# InsightForge AutoML Workbench
 
-A data science lab for tabular supervised learning that runs entirely in the browser: exploratory data analysis (EDA), preprocessing, feature engineering, model training, evaluation and explainability. There is no backend, no paid API and no account. Uploaded data never leaves the browser tab.
+A strictly Data Science web application that turns messy files into trained,
+explained machine learning models - entirely in the browser. No backend, no
+database, no pre-made dataset: you bring your own data.
 
-Built with React + Vite + TypeScript + Tailwind CSS. CSV parsing uses PapaParse, charts use Recharts, and all machine learning is implemented in TypeScript in a Web Worker (`src/workers/ml.worker.ts`) so training never blocks the UI.
+**Workflow:** Ingest -> Audit and Clean -> AI Plan -> Train and Tune ->
+Results and Explain -> Predict and Export.
 
-## Why classical ML in a worker (and no Transformers.js / WebGPU)
+## What it does
 
-For tabular supervised learning, classical algorithms (logistic regression, trees, forests, k-NN, Naive Bayes) are the right tool: they train in milliseconds-to-seconds on CPU, need zero model download, and produce serializable artifacts. This project deliberately does not use Transformers.js or WebGPU - claiming them would add a large download for no modelling benefit on tabular data.
+### 1. Universal ingestion
+Drag and drop, browse, or paste data. Supported formats:
 
-## Features
+- CSV, TSV and TXT with delimiter sniffing (comma, semicolon, tab, pipe),
+  quoted fields, ragged-row handling and a header-row toggle
+- Excel XLSX / XLS and ODS via SheetJS, with a sheet selector
+- JSON (array of objects, nested objects flattened one level) and JSONL
+- PDF via PDF.js: text items are clustered by coordinates into lines and
+  table-like rows, with an extracted-text preview and a parse-confidence note
+- Images (PNG, JPG, WEBP, BMP) via Tesseract.js OCR, lazy-loaded with
+  progress, then parsed as text/table
+- Parquet via hyparquet (pure JavaScript reader, lazy-loaded)
+- HTML tables
+- Optional second file joined on a chosen key column (inner or left join)
 
-### Data
-- Bring your own CSV: drag-and-drop or file picker (PapaParse), with a 20 MB guard prompt and a 50,000-row warning. There is no pre-loaded or built-in dataset - the app starts empty and only ever analyses files you upload.
-- In-app guidance on CSV structure: header row, one observation per row, one target column, feature columns, missing values, and why ID / leakage columns should be removed.
-- Save / load / delete your own uploaded dataset in IndexedDB, so you can return to it later in the same browser. Settings and the last dataset summary persist in localStorage.
-- Target column selector and classification vs regression auto-detection (with manual override).
-- Clear four-step workflow (1 Upload Data, 2 Explore, 3 Train Models, 4 Results and Explain) with steps locked until their prerequisites are met. Light theme by default, with a dark theme toggle.
+Every import shows detected format, rows/columns, parse warnings and a raw
+preview. Nothing proceeds until you confirm the extracted table. Guards:
+25 MB per file, 100,000 rows, 200 columns.
 
-### Explore (EDA)
-- Per-column type, missing %, unique count, mean, median, std, min, quartiles, max, skewness, IQR outlier count, top categorical values.
-- Target distribution chart, missing-values chart, a column explorer (histogram for numeric columns, category bars for categorical columns), and a Pearson correlation heatmap with a colour scale (pairwise-complete). Every chart has labelled axes, a legend, tooltips and a plain-language caption.
+### 2. Data quality audit - cleaning only on your command
+The audit runs automatically but **never cleans automatically**. It reports,
+with counts: missing values, exact duplicates, constant and near-constant
+columns, ID-like columns, type conflicts, numbers stored as text (currency,
+commas, percent, accounting negatives), inconsistent category spellings,
+mixed date formats, IQR outliers, high-cardinality categoricals, padded
+whitespace, blank/duplicate headers, target imbalance, and leakage suspects
+(post-outcome sounding names and near-perfect target correlation - flagged as
+suspects only, never auto-dropped).
 
-### Train
-- Preprocessing fit on the training split only (no leakage): median imputation (numeric), mode imputation (categorical), optional standardization, one-hot encoding capped at 12 categories per column (rest grouped as `__other__`).
-- Optional feature selection: top-k encoded features by ANOVA F-statistic (classification) or absolute correlation with the target (regression).
-- Train/test split %, random seed, k-fold cross-validation (0 = off).
-- Models, all implemented from scratch in TypeScript:
-  - Classification: Logistic Regression (one-vs-rest, gradient descent, L2), k-Nearest Neighbors, Decision Tree (Gini), Random Forest (bagging + feature subsampling), Gaussian Naive Bayes.
-  - Regression: Ridge Regression (closed-form), k-NN regressor, Decision Tree regressor (variance reduction), Random Forest regressor.
-- Training runs in a Web Worker with progress reporting and a working cancel button.
+The cleaning plan lists each proposed operation with its reason, affected
+rows/cells and risk level, with an approve/reject checkbox per operation.
+Drop-column operations default to not approved. Nothing is applied until you
+click **Clean Data**. You get a before/after summary, version history with
+undo, a cleaning-log export and a cleaned-CSV export.
 
-### Evaluate
-- Classification: accuracy, macro precision / recall / F1, ROC-AUC (binary, or macro one-vs-rest for multiclass), confusion matrix, ROC curve (binary).
-- Regression: RMSE, MAE, R2, MAPE, actual-vs-predicted and residual plots.
-- Cross-validation mean +/- std per model, training time, model comparison chart.
-- Explainability: permutation importance per original feature (grouped one-hot columns, measured on the test set) and linear coefficients for Logistic / Ridge.
+### 3. Cohere AI copilot + training plan
+Enter your own Cohere API key (password field). The key stays in memory /
+sessionStorage by default; an optional "remember in this browser" checkbox
+stores it in localStorage with a security warning, and there is a clear-key
+button. The key is never hardcoded, logged, or included in any export.
 
-### Predict
-- Prediction explorer: edit feature values and get a live prediction (with class probabilities) from any trained model. It uses the same serializable artifact + preprocessing code as evaluation.
+- Privacy default is **metadata only**: column names, types, statistics and
+  quality issues - no raw rows. Including up to 20 sample rows is an explicit
+  opt-in. You can preview the exact payload before anything is sent.
+- Cohere (default model `command-a-03-2025`) returns a structured JSON
+  training plan: problem type, target and rationale, dropped columns,
+  leakage warnings, feature engineering, candidate models with rationale,
+  primary metric, validation scheme, hyperparameter ranges, imbalance
+  strategy and risks.
+- The plan is parsed defensively and validated against your actual columns:
+  unknown columns/models are rejected, ranges are clamped, and every fix is
+  shown as a warning. The plan is fully editable and must be approved by you
+  before training.
+- No key, API error, or invalid JSON: a deterministic **local planner**
+  produces the same-shaped plan from profile rules, clearly labelled as not
+  AI, with the error shown honestly.
+- Optional Cohere Embed turns a text column into PCA-reduced embedding
+  features. Optional post-training Cohere interpretation is grounded only in
+  computed metrics and labelled as AI interpretation.
 
-### Insights
-- Rule-grounded analyst panel: natural-language statements generated only from computed statistics and metrics. This is not an LLM and makes no external calls.
-- Question box with a deterministic parser (for example "which feature is most important", "what is the accuracy", "missing values", "correlation with target", "outliers", "class balance", or a column name). Unknown questions return honest guidance instead of invented numbers.
+**CORS caveat:** the app calls the Cohere API directly from the browser. If
+Cohere blocks cross-origin browser calls in your environment, the app shows a
+clear error and the local planner keeps you unblocked; a small serverless
+proxy would be needed for the AI path in that case. No backend is included.
 
-### Export
-- Test-set predictions CSV, model JSON (preprocessor + serializable artifact + metrics), Markdown report.
+### 4. Strong ML engine (Web Worker, progress + cancel)
+Models, all implemented in TypeScript and trained on your data in a worker:
 
-## Architecture
+- Histogram Gradient Boosting (binned split search, second-order
+  gradient/Hessian leaf values, L2, row/column subsampling, early stopping)
+- Random Forest, CART Decision Tree
+- Logistic Regression (one-vs-rest), Ridge Regression (closed form)
+- Gaussian Naive Bayes, k-Nearest Neighbours, Dummy baseline
 
+Boosting path note: `@wlearn/xgboost` was spike-tested (it trains in Node),
+but its browser bundle is about 5.6 MB with a CommonJS entry and risky worker
+integration, so this version ships an honest from-scratch Histogram Gradient
+Boosting instead. It is never labelled XGBoost or LightGBM.
+
+Correctness features:
+
+- **Leakage-safe pipeline:** imputation, encoding, scaling, target encoding
+  (out-of-fold for training rows), TF-IDF vocabulary, feature selection and
+  embedding PCA are fit inside each CV fold and on the training split only.
+- Feature engineering from the plan: date parts (with cyclical month),
+  text TF-IDF, target encoding, numeric interactions/ratios, log transform
+  for skewed columns, quantile binning - all fold-safe.
+- Seeded random-search hyperparameter optimization with a trial budget
+  selector (10/30/60/100), scored on up to 3 folds, best config per family
+  re-scored on all folds, live trial leaderboard.
+- Validation schemes: stratified k-fold, group k-fold, time split, random.
+- Class imbalance: class weights or random oversampling inside training
+  folds only, never before splitting.
+- Stacking ensemble from out-of-fold predictions with a logistic/ridge
+  meta-learner, scored honestly by cross-validation over the OOF features.
+- Platt probability calibration with calibration curve, Brier and log-loss
+  before/after. Threshold explorer with precision/recall/F1 and FP/FN cost
+  inputs for binary classification.
+
+### 5. Results and explain
+Leaderboard ranked by CV score, hyperparameter trials table, ROC and
+precision-recall curves, confusion-matrix heatmap, calibration curve,
+actual-vs-predicted and residual charts, permutation importance (grouped by
+source column), partial dependence for top features, learning curve,
+threshold/cost explorer, and a grounded question box that answers only from
+computed results.
+
+### 6. Predict and export
+- Prediction explorer with editable inputs, class probabilities and
+  occlusion explanation (change one feature to baseline, measure the delta).
+- Batch prediction from a new file (same parsers), schema-match report,
+  predictions CSV, and a PSI drift report versus the training data.
+- Experiment history in localStorage with a comparison table and CSV export.
+- Exports: cleaned CSV, holdout predictions CSV, model JSON, Markdown model
+  card, training plan, cleaning log, and a Jupyter notebook (.ipynb) with
+  reproducible pandas + scikit-learn starting code mirroring the chosen
+  preprocessing, model and metrics.
+
+## Benchmark (measured, reproducible)
+
+Run it yourself:
+
+```bash
+npm install
+npm run benchmark
 ```
-src/
-  App.tsx               UI: Upload Data / Explore / Train Models / Results and Explain
-  lib/
-    types.ts            shared types, serializable model artifacts
-    stats.ts            descriptive statistics, correlation, task detection, seeded RNG
-    ml.ts               preprocessing, algorithms, metrics, training pipeline, predictArtifact
-    insights.ts         rule-grounded insights + question parser
-    idb.ts              minimal IndexedDB wrapper
-  workers/
-    ml.worker.ts        runs runTraining off the main thread, posts progress
-public/
-  _redirects            SPA fallback for Cloudflare Pages / Netlify-style hosts
-vercel.json             SPA rewrite + build settings for Vercel
-```
 
-Model artifacts are plain JSON: logistic weights, ridge weights, k-NN stored points (capped at 5,000), tree nodes, forest trees, Naive Bayes parameters. `predictArtifact` in `src/lib/ml.ts` is shared by the worker (evaluation) and the UI (live prediction), so both paths compute identical predictions.
+The harness (`scripts/benchmark.mjs`) generates messy datasets in memory
+(nothing is shipped in the app), then checks parsers (CSV, semicolon TXT,
+JSON flattening, JSONL with a bad line, XLSX round-trip, generated text PDF),
+audit detection of planted issues, approval-only cleaning, the local planner,
+mocked Cohere plan validation (fenced JSON, unknown columns/models rejected,
+non-JSON rejected), full training with HPO, stacking, calibration, batch
+prediction, drift detection, a regression run, and notebook validity.
+
+Latest measured results (Node, this repo):
+
+- Parsers: all passed. PDF table extraction: 5 rows x 2 cols, confidence
+  0.87 on a generated text PDF.
+- Audit on a planted-mess 3,040-row churn table: 15 issues found, 40 exact
+  duplicates, quality 73/100. Approved cleaning: 3,040 -> 3,000 rows,
+  12 operations applied; input table verified unmutated.
+- Classification (messy churn, 3,000 rows, 30-trial budget, 5 folds):
+  Random Forest CV F1 0.733, holdout accuracy 0.873, F1 0.720, ROC-AUC
+  0.814. Histogram Gradient Boosting CV F1 0.697, ROC-AUC 0.827. Logistic
+  Regression CV F1 0.675, ROC-AUC 0.862. Dummy baseline CV F1 0.467.
+- Regression (house price, 2,427 rows): Ridge holdout R2 0.987, Random
+  Forest R2 0.981, Histogram Gradient Boosting R2 0.964, Dummy R2 -0.002.
+
+These numbers are on generated benchmark data. Accuracy on your data depends
+on your data - the app reports honest cross-validated and holdout metrics for
+every run and never guarantees a score.
 
 ## Run locally
 
 ```bash
 npm install
-npm run dev        # development server
-npm run build      # typecheck + production build into dist/
-npm run preview    # preview the production build
+npm run dev
 ```
 
-## Deploy (free tiers)
+Production build:
 
-No environment variables are required (see `.env.example`). Free-tier terms change over time - check the provider's current limits before relying on them.
+```bash
+npm run build
+npm run preview
+```
 
-### Vercel
-1. Push this folder to a Git repository (or use `npx vercel` from this folder).
-2. In Vercel, choose "Add New Project" and import the repository. If this app is a subfolder of a larger repo, set the Root Directory to this folder.
-3. Framework preset: Vite. Build command: `npm run build`. Output directory: `dist`. (These are already in `vercel.json`.)
-4. Deploy. No environment variables needed.
+No environment variables are required. The Cohere key is entered in the
+browser only (Step 3) and is never part of the build.
 
-### Cloudflare Pages
-1. Push this folder to a Git repository.
-2. In Cloudflare dashboard: Workers & Pages - Create - Pages - Connect to Git.
-3. Build command: `npm run build`. Build output directory: `dist`. If this app is a subfolder, set the root directory accordingly.
-4. Deploy. `public/_redirects` provides the SPA fallback. No environment variables needed.
+## Deploy
+
+The app is a static site (`dist/` after `npm run build`).
+
+- **Vercel:** import the GitHub repo, framework preset Vite, build command
+  `npm run build`, output directory `dist`. No env vars needed.
+- **Cloudflare Pages:** build command `npm run build`, output directory
+  `dist`. No env vars needed.
+
+## Packages
+
+Two ZIPs are produced for handover:
+
+- `insightforge-automl.zip` - clean source for GitHub/Vercel (no
+  `node_modules`, no `dist`). Builds with `npm install && npm run build`.
+- `insightforge-automl-full.zip` - heavy full package: the same source plus
+  the production build and vendored runtime assets the app actually uses
+  (PDF.js worker, Tesseract OCR worker/core WASM and English language data
+  under `public/vendor/tesseract/`, which the app prefers over the CDN when
+  present), docs and the benchmark harness. See `MANIFEST.md` inside it.
 
 ## Limitations (honest)
 
-- Browser memory is the hard limit. Files over 20 MB prompt first; training uses a seeded cap of 30,000 rows; k-NN artifacts store at most 5,000 training points; permutation importance uses at most 800 test rows.
-- One-hot encoding caps each categorical column at 12 categories. Very high-cardinality columns (IDs, free text) should be dropped before upload - the app does not do text embeddings or target encoding.
-- No class-weighting / resampling for severe imbalance, no hyperparameter search, no calibration, no time-series split. The split is a seeded shuffle; for time-ordered data, results can be optimistic.
-- Logistic regression uses full-batch gradient descent; on very wide encoded data, reduce iterations or enable feature selection.
-- Insights are rule-based statements over computed numbers, not an LLM. They cannot reason beyond the statistics the app computes.
-- Free hosting tiers (Vercel / Cloudflare Pages) change their limits over time; the app itself needs only static file hosting.
+- PDF table extraction is heuristic (coordinate clustering). Scanned PDFs
+  need OCR; complex multi-column layouts may extract imperfectly. Always
+  check the extracted-table preview before confirming.
+- OCR accuracy and speed depend on image quality; English only in this
+  version. First OCR use downloads the engine/language data unless the
+  vendored full package is deployed.
+- Browser limits: 25 MB files, 100,000 rows, 200 columns; training uses at
+  most 30,000 seeded-sampled rows (with a warning). Large HPO budgets on
+  large data take minutes - training runs in a worker with progress and
+  cancel.
+- Cohere usage costs and rate limits are on your own key. Direct browser
+  calls may be CORS-blocked in some environments (see caveat above); the
+  local planner is the fallback.
+- Calibration is fit on out-of-fold scores and evaluated on the holdout; it
+  does not always improve Brier score - the app shows before/after honestly.
+- The exported notebook is a reproducible starting point, not a bit-exact
+  replica of the in-browser engine.
 
-## License
+## Tech
 
-MIT - see `LICENSE`.
+React + Vite + TypeScript + Tailwind, Recharts for charts, SheetJS (xlsx),
+PDF.js (pdfjs-dist), Tesseract.js, hyparquet, PapaParse. ML engine, audit,
+planner and exports are modular TypeScript under `src/lib/`, training runs in
+`src/workers/train.worker.ts`.

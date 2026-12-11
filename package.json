@@ -1,1 +1,35 @@
-{"dependencies":{"papaparse":"^5.4.1","react":"^18.3.1","react-dom":"^18.3.1","recharts":"^2.15.0"},"description":"InsightForge AutoML - browser-only tabular supervised ML lab. No backend, no paid API.","devDependencies":{"@types/papaparse":"^5.3.15","@types/react":"^18.3.12","@types/react-dom":"^18.3.1","@vitejs/plugin-react":"^4.3.4","autoprefixer":"^10.4.20","postcss":"^8.4.49","tailwindcss":"^3.4.15","typescript":"^5.6.3","vite":"^5.4.11"},"name":"insightforge-automl","private":true,"scripts":{"build":"tsc -b && vite build","dev":"vite","preview":"vite preview","typecheck":"tsc -b --noEmit"},"type":"module","version":"1.0.0"}
+{
+  "dependencies": {
+    "hyparquet": "^1.35.1",
+    "papaparse": "^5.4.1",
+    "pdfjs-dist": "^6.5.438",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "recharts": "^2.15.0",
+    "tesseract.js": "^7.0.0",
+    "xlsx": "^0.18.5"
+  },
+  "description": "InsightForge AutoML Workbench - any-format ingestion, data quality audit with approved cleaning, Cohere AI training plans, leakage-safe tuned ML in the browser.",
+  "devDependencies": {
+    "@types/papaparse": "^5.3.15",
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "@vitejs/plugin-react": "^4.3.4",
+    "autoprefixer": "^10.4.20",
+    "postcss": "^8.4.49",
+    "tailwindcss": "^3.4.15",
+    "typescript": "^5.6.3",
+    "vite": "^5.4.11"
+  },
+  "name": "insightforge-automl",
+  "private": true,
+  "scripts": {
+    "build": "tsc -b && vite build",
+    "dev": "vite",
+    "preview": "vite preview",
+    "typecheck": "tsc -b --noEmit",
+    "benchmark": "node scripts/benchmark.mjs"
+  },
+  "type": "module",
+  "version": "2.0.0"
+}

@@ -1,4 +1,4 @@
-import type { Row } from './types';
+import type { Table } from './core';
 
 /** Minimal IndexedDB wrapper: one saved dataset under a fixed key. */
 const DB = 'insightforge-automl';
@@ -14,7 +14,7 @@ function open(): Promise<IDBDatabase> {
   });
 }
 
-export interface SavedDataset { name: string; rows: Row[]; savedAt: string }
+export interface SavedDataset { name: string; table: Table; savedAt: string }
 
 export async function idbSave(data: SavedDataset): Promise<void> {
   const db = await open();
